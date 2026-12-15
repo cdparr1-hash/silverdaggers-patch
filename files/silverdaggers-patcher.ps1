@@ -1,7 +1,7 @@
 # Silver Daggers - Update & Play
 # Downloads any new or changed Silver Daggers client files, then starts EverQuest.
 # Started by "Play Silver Daggers.bat" in the EverQuest folder. Originals of replaced files are kept in silverdaggers-backup\
-param([string]$BaseUrl = 'https://raw.githubusercontent.com/OWNER/REPO/main')
+param([string]$BaseUrl = 'https://raw.githubusercontent.com/cdparr1-hash/silverdaggers-patch/main')
 $ErrorActionPreference = 'Stop'
 $eq = $PSScriptRoot
 $Host.UI.RawUI.WindowTitle = 'Silver Daggers - Update & Play'
