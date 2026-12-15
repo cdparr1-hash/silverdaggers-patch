@@ -1,0 +1,6 @@
+5
+T05,T05
+pma,pma
+myg,myg
+hhm,highkeep_chr
+qcm,freportn_chr
