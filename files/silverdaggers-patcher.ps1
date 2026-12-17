@@ -38,6 +38,9 @@ try {
         Move-Item -LiteralPath $tmp $dest -Force
         $changed++
     }
+    # One-time client fix: some RoF2 copies ship gequip5.s3d renamed to gequip5_original.s3d (missing weapon and armor models).
+    $g5 = Join-Path $eq 'gequip5.s3d'; $g5o = Join-Path $eq 'gequip5_original.s3d'
+    if (-not (Test-Path -LiteralPath $g5) -and (Test-Path -LiteralPath $g5o)) { Rename-Item -LiteralPath $g5o 'gequip5.s3d'; Write-Host '  fixed gequip5.s3d'; $changed++ }
     if ($changed) { Write-Host "Updated $changed file(s)." -ForegroundColor Green } else { Write-Host 'Everything is up to date.' -ForegroundColor Green }
 }
 catch {
