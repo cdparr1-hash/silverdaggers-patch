@@ -41,6 +41,17 @@ try {
     # One-time client fix: some RoF2 copies ship gequip5.s3d renamed to gequip5_original.s3d (missing weapon and armor models).
     $g5 = Join-Path $eq 'gequip5.s3d'; $g5o = Join-Path $eq 'gequip5_original.s3d'
     if (-not (Test-Path -LiteralPath $g5) -and (Test-Path -LiteralPath $g5o)) { Rename-Item -LiteralPath $g5o 'gequip5.s3d'; Write-Host '  fixed gequip5.s3d'; $changed++ }
+    # SD-icon shortcuts to Play Silver Daggers.bat, in the EverQuest folder and on the desktop (made when missing).
+    $ico = Join-Path $eq 'SilverDaggers.ico'; $bat = Join-Path $eq 'Play Silver Daggers.bat'
+    if ((Test-Path -LiteralPath $ico) -and (Test-Path -LiteralPath $bat)) {
+        $sh = New-Object -ComObject WScript.Shell
+        foreach ($where in @($eq, [Environment]::GetFolderPath('Desktop'))) {
+            $lnk = Join-Path $where 'Silver Daggers.lnk'
+            if ($where -and -not (Test-Path -LiteralPath $lnk)) {
+                try { $s = $sh.CreateShortcut($lnk); $s.TargetPath = $bat; $s.WorkingDirectory = $eq; $s.IconLocation = "$ico,0"; $s.Description = 'Silver Daggers - Update & Play'; $s.Save() } catch {}
+            }
+        }
+    }
     if ($changed) { Write-Host "Updated $changed file(s)." -ForegroundColor Green } else { Write-Host 'Everything is up to date.' -ForegroundColor Green }
 }
 catch {
