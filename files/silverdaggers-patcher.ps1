@@ -107,6 +107,9 @@ try {
                     $text = Set-IniValue $text 'Socials' "Page10Button${n}Color" '0'
                     $text = Set-IniValue $text 'Socials' "Page10Button${n}Name" $botButtons[$n - 1][0]
                 }
+                # Attack takes bots off hold first (Hold then Attack would otherwise leave them standing)
+                $text = Set-IniValue $text 'Socials' 'Page10Button1Line1' '^hold clear spawned'
+                $text = Set-IniValue $text 'Socials' 'Page10Button1Line2' '^attack spawned'
                 [IO.File]::WriteAllText($ini.FullName, $text, $enc)
             }
             if (Test-Path -LiteralPath $ui) {
@@ -139,6 +142,17 @@ try {
                 Write-Host "  filled the Bot Commands window for $name" -ForegroundColor Green
             }
             if (-not $gameOpen) { Add-Content -LiteralPath $done2File $name }
+        }
+        # Dec 20: the window's Attack button now clears hold first. Fix characters set up before that: only an Attack
+        # button that is still exactly our original one line. No marker file; a fixed button simply no longer matches.
+        foreach ($ini in @(Get-ChildItem -LiteralPath $eq -Filter '*_silverdaggers.ini' | Where-Object { $_.Name -notlike 'UI_*' })) {
+            $text = [IO.File]::ReadAllText($ini.FullName)
+            if ($text -match '(?m)^Page10Button1Name=Attack\s*$' -and $text -match '(?m)^Page10Button1Line1=\^attack spawned\s*$' -and $text -notmatch '(?m)^Page10Button1Line2=') {
+                $text = Set-IniValue $text 'Socials' 'Page10Button1Line1' '^hold clear spawned'
+                $text = Set-IniValue $text 'Socials' 'Page10Button1Line2' '^attack spawned'
+                [IO.File]::WriteAllText($ini.FullName, $text, $enc)
+                Write-Host ('  Attack button now clears hold first for ' + ($ini.Name -replace '_silverdaggers\.ini$', '')) -ForegroundColor Green
+            }
         }
     }
 }
