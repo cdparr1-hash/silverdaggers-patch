@@ -1,7 +1,7 @@
 # Silver Daggers - Update & Play
 # Downloads any new or changed Silver Daggers client files, then starts EverQuest.
 # Started by "Play Silver Daggers.bat" in the EverQuest folder. Originals of replaced files are kept in silverdaggers-backup\
-param([string]$BaseUrl = 'https://raw.githubusercontent.com/cdparr1-hash/silverdaggers-patch/main')
+param([string]$BaseUrl = 'https://raw.githubusercontent.com/cdparr1-hash/silverdaggers-patch/main', [switch]$Relaunched)
 $ErrorActionPreference = 'Stop'
 $eq = $PSScriptRoot
 $Host.UI.RawUI.WindowTitle = 'Silver Daggers - Update & Play'
@@ -37,6 +37,13 @@ try {
         }
         Move-Item -LiteralPath $tmp $dest -Force
         $changed++
+        if ($rel -eq 'silverdaggers-patcher.ps1') { $selfUpdated = $true }
+    }
+    # This patcher just updated itself: run the new version now (once), so its new steps happen in this same start.
+    if ($selfUpdated -and -not $Relaunched) {
+        Write-Host 'The updater itself was updated - continuing with the new version...' -ForegroundColor Cyan
+        & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $eq 'silverdaggers-patcher.ps1') -BaseUrl $BaseUrl -Relaunched
+        exit
     }
     # One-time client fix: some RoF2 copies ship gequip5.s3d renamed to gequip5_original.s3d (missing weapon and armor models).
     $g5 = Join-Path $eq 'gequip5.s3d'; $g5o = Join-Path $eq 'gequip5_original.s3d'
