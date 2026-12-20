@@ -60,6 +60,60 @@ catch {
     Start-Sleep 5
 }
 
+# Bot Commands window (Dec 20). Once per character: add 12 bot command buttons on Actions > Socials page 10, switch the
+# character to the SilverDaggers UI skin (default UI plus a titled "Bot Commands" hotbar 10) and show that window.
+# Skipped while EverQuest is running, because the game rewrites these files when it closes. Socials already on page 10
+# are never overwritten. Originals go to silverdaggers-backup\ini\. Characters done are listed in silverdaggers-botui.txt
+# (delete a name there to redo it).
+function Set-IniValue([string]$text, [string]$section, [string]$key, [string]$value) {
+    $lines = [Collections.Generic.List[string]]($text -split "`r?`n")
+    $start = $lines.IndexOf("[$section]")
+    if ($start -lt 0) { if ($lines[$lines.Count - 1] -eq '') { $lines.RemoveAt($lines.Count - 1) }; $lines.Add("[$section]"); $lines.Add("$key=$value"); return ($lines -join "`r`n") + "`r`n" }
+    $end = $lines.Count
+    for ($k = $start + 1; $k -lt $lines.Count; $k++) { if ($lines[$k] -like '`[*') { $end = $k; break } }
+    for ($k = $start + 1; $k -lt $end; $k++) { if ($lines[$k] -like "$key=*") { $lines[$k] = "$key=$value"; return $lines -join "`r`n" } }
+    $lines.Insert($start + 1, "$key=$value")
+    return $lines -join "`r`n"
+}
+try {
+    if (-not (Get-Process eqgame -ErrorAction SilentlyContinue) -and (Test-Path (Join-Path $eq 'uifiles\SilverDaggers\EQUI_HotButtonWnd.xml'))) {
+        $doneFile = Join-Path $eq 'silverdaggers-botui.txt'
+        $done = @(); if (Test-Path -LiteralPath $doneFile) { $done = @(Get-Content -LiteralPath $doneFile) }
+        $botButtons = @(
+            @('Attack', '^attack spawned'), @('Hold', '^hold spawned'), @('Release', '^release spawned'), @('Follow', '^follow spawned'),
+            @('Guard', '^guard spawned'), @('Summon', '^botsummon spawned'), @('Heal', '^cast regularheals'), @('Rez', '^cast resurrects'),
+            @('Cure', '^cast cures'), @('Slow', '^cast slows'), @('Mez', '^cast mez'), @('Menu', '^menu'))
+        $enc = New-Object Text.UTF8Encoding $false
+        foreach ($ini in @(Get-ChildItem -LiteralPath $eq -Filter '*_silverdaggers.ini' | Where-Object { $_.Name -notlike 'UI_*' })) {
+            $name = $ini.Name -replace '_silverdaggers\.ini$', ''
+            if ($done -contains $name) { continue }
+            $ui = Join-Path $eq ('UI_' + $ini.Name)
+            $bdir = Join-Path $backup 'ini'; if (-not (Test-Path $bdir)) { New-Item -ItemType Directory -Force $bdir | Out-Null }
+            foreach ($f in @($ini.FullName, $ui)) { if (Test-Path -LiteralPath $f) { $b = Join-Path $bdir ((Split-Path $f -Leaf) + '.before-botui'); if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $f $b } } }
+            $text = [IO.File]::ReadAllText($ini.FullName)
+            if ($text -notmatch '(?m)^Page10Button\d+') {
+                for ($n = 1; $n -le $botButtons.Count; $n++) {
+                    $text = Set-IniValue $text 'Socials' "Page10Button${n}Line1" $botButtons[$n - 1][1]
+                    $text = Set-IniValue $text 'Socials' "Page10Button${n}Color" '0'
+                    $text = Set-IniValue $text 'Socials' "Page10Button${n}Name" $botButtons[$n - 1][0]
+                }
+                [IO.File]::WriteAllText($ini.FullName, $text, $enc)
+            }
+            if (Test-Path -LiteralPath $ui) {
+                $t = [IO.File]::ReadAllText($ui)
+                $t = Set-IniValue $t 'Main' 'UISkin' 'SilverDaggers'
+                foreach ($kv in @(@('Show', '1'), @('ShowSpinner', '0'), @('WidthWindowed', '200'), @('HeightWindowed', '170'), @('RestoreWidthWindowed', '200'), @('RestoreHeightWindowed', '170'))) {
+                    $t = Set-IniValue $t 'HotButtonWnd10' $kv[0] $kv[1]
+                }
+                [IO.File]::WriteAllText($ui, $t, $enc)
+            }
+            Add-Content -LiteralPath $doneFile $name
+            Write-Host "  added the Bot Commands window for $name" -ForegroundColor Green
+        }
+    }
+}
+catch { Write-Host "Bot Commands window setup skipped: $($_.Exception.Message)" -ForegroundColor Yellow }
+
 # Start EverQuest. To run it on one CPU core (helps if the game runs too fast), create an empty file named
 # singlecore.txt in the EverQuest folder.
 $exe = Join-Path $eq 'eqgame.exe'
