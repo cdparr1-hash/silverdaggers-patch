@@ -110,6 +110,25 @@ try {
             Add-Content -LiteralPath $doneFile $name
             Write-Host "  added the Bot Commands window for $name" -ForegroundColor Green
         }
+        # Put the 12 bot buttons on the Bot Commands window (hotbar 10, page 1), once per character, only when that
+        # page is still empty. A social on a hotbar is saved as E<index>, index = (social page - 1) * 12 + (button - 1),
+        # so Socials page 10 is E108-E119. Characters done are listed in silverdaggers-botui2.txt.
+        $done2File = Join-Path $eq 'silverdaggers-botui2.txt'
+        $done2 = @(); if (Test-Path -LiteralPath $done2File) { $done2 = @(Get-Content -LiteralPath $done2File) }
+        foreach ($ini in @(Get-ChildItem -LiteralPath $eq -Filter '*_silverdaggers.ini' | Where-Object { $_.Name -notlike 'UI_*' })) {
+            $name = $ini.Name -replace '_silverdaggers\.ini$', ''
+            if ($done2 -contains $name) { continue }
+            $text = [IO.File]::ReadAllText($ini.FullName)
+            if ($text -notmatch '(?m)^Page10Button1Name=') { continue }   # social buttons not set up yet
+            $m = [regex]::Match($text, '(?ms)^\[HotButtons10\]\r?\n(.*?)(?=^\[|\z)')
+            if (-not ($m.Success -and $m.Groups[1].Value -match '(?m)^Page1Button\d+=')) {
+                $b = Join-Path (Join-Path $backup 'ini') ($ini.Name + '.before-botui2'); if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $ini.FullName $b }
+                for ($n = 12; $n -ge 1; $n--) { $text = Set-IniValue $text 'HotButtons10' "Page1Button$n" ('E' + (107 + $n) + ',@-1,0000000000000000,0,') }
+                [IO.File]::WriteAllText($ini.FullName, $text, $enc)
+                Write-Host "  filled the Bot Commands window for $name" -ForegroundColor Green
+            }
+            Add-Content -LiteralPath $done2File $name
+        }
     }
 }
 catch { Write-Host "Bot Commands window setup skipped: $($_.Exception.Message)" -ForegroundColor Yellow }
