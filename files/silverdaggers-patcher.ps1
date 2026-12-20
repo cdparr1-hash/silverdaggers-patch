@@ -45,18 +45,17 @@ try {
         & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $eq 'silverdaggers-patcher.ps1') -BaseUrl $BaseUrl -Relaunched
         exit
     }
-    # Silver Daggers Guild Hall (Dec 20): guildhall.s3d / _obj / _chr are the Halls of Honor building under the Guild
-    # Hall's name (the real hohonora.* files are untouched). The stock Guild Hall's own newer-format files would be loaded
-    # instead of them, so they are moved into silverdaggers-backup\ (put them back from there to undo).
-    if (Test-Path -LiteralPath (Join-Path $eq 'guildhall.s3d')) {
-        foreach ($old in @('guildhall.eqg', 'guildhall.zon', 'guildhall_assets.txt', 'guildhall_environmentemitters.txt')) {
-            $p = Join-Path $eq $old
-            if (Test-Path -LiteralPath $p) {
-                $b = Join-Path $backup $old
-                if (-not (Test-Path $backup)) { New-Item -ItemType Directory -Force $backup | Out-Null }
-                if (Test-Path -LiteralPath $b) { Remove-Item -LiteralPath $p -Force } else { Move-Item -LiteralPath $p $b }
-                Write-Host "  stored the stock $old in silverdaggers-backup"; $changed++
-            }
+    # Silver Daggers Guild Hall (Dec 20, take 2): the hall is now the third live guild hall's building, shipped above as
+    # guildhall.eqg / .zon / _assets.txt (copies of the stock guildhall3.* files, which stay untouched). The earlier
+    # Halls of Honor copy (guildhall.s3d etc.; the real hohonora.* files were never touched) would be drawn instead, so
+    # its leftovers are moved into silverdaggers-backup\hoh-hall\ (delete that folder any time).
+    $hoh = Join-Path $backup 'hoh-hall'
+    foreach ($old in @('guildhall.s3d', 'guildhall_obj.s3d', 'guildhall_sounds.eff', 'guildhall_sndbnk.eff')) {
+        $p = Join-Path $eq $old
+        if (Test-Path -LiteralPath $p) {
+            if (-not (Test-Path $hoh)) { New-Item -ItemType Directory -Force $hoh | Out-Null }
+            Move-Item -LiteralPath $p (Join-Path $hoh $old) -Force
+            Write-Host "  retired the old Halls of Honor hall file $old"; $changed++
         }
     }
     # One-time client fix: some RoF2 copies ship gequip5.s3d renamed to gequip5_original.s3d (missing weapon and armor models).
