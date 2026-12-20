@@ -69,7 +69,7 @@ catch {
 
 # Bot Commands window (Dec 20). Once per character: add 12 bot command buttons on Actions > Socials page 10, switch the
 # character to the SilverDaggers UI skin (default UI plus a titled "Bot Commands" hotbar 10) and show that window.
-# Skipped while EverQuest is running, because the game rewrites these files when it closes. Socials already on page 10
+# Socials already on page 10
 # are never overwritten. Originals go to silverdaggers-backup\ini\. Characters done are listed in silverdaggers-botui.txt
 # (delete a name there to redo it).
 function Set-IniValue([string]$text, [string]$section, [string]$key, [string]$value) {
@@ -83,7 +83,10 @@ function Set-IniValue([string]$text, [string]$section, [string]$key, [string]$va
     return $lines -join "`r`n"
 }
 try {
-    if (-not (Get-Process eqgame -ErrorAction SilentlyContinue) -and (Test-Path (Join-Path $eq 'uifiles\SilverDaggers\EQUI_HotButtonWnd.xml'))) {
+    # Runs even when another EverQuest window is open (two-boxing). A character that is in game right now may save over
+    # these changes when it camps, so a character only counts as done when this ran with no EverQuest open.
+    $gameOpen = [bool](Get-Process eqgame -ErrorAction SilentlyContinue)
+    if (Test-Path (Join-Path $eq 'uifiles\SilverDaggers\EQUI_HotButtonWnd.xml')) {
         $doneFile = Join-Path $eq 'silverdaggers-botui.txt'
         $done = @(); if (Test-Path -LiteralPath $doneFile) { $done = @(Get-Content -LiteralPath $doneFile) }
         $botButtons = @(
@@ -114,7 +117,7 @@ try {
                 }
                 [IO.File]::WriteAllText($ui, $t, $enc)
             }
-            Add-Content -LiteralPath $doneFile $name
+            if (-not $gameOpen) { Add-Content -LiteralPath $doneFile $name }
             Write-Host "  added the Bot Commands window for $name" -ForegroundColor Green
         }
         # Put the 12 bot buttons on the Bot Commands window (hotbar 10, page 1), once per character, only when that
@@ -129,12 +132,13 @@ try {
             if ($text -notmatch '(?m)^Page10Button1Name=') { continue }   # social buttons not set up yet
             $m = [regex]::Match($text, '(?ms)^\[HotButtons10\]\r?\n(.*?)(?=^\[|\z)')
             if (-not ($m.Success -and $m.Groups[1].Value -match '(?m)^Page1Button\d+=')) {
-                $b = Join-Path (Join-Path $backup 'ini') ($ini.Name + '.before-botui2'); if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $ini.FullName $b }
+                $bdir = Join-Path $backup 'ini'; if (-not (Test-Path $bdir)) { New-Item -ItemType Directory -Force $bdir | Out-Null }
+                $b = Join-Path $bdir ($ini.Name + '.before-botui2'); if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $ini.FullName $b }
                 for ($n = 12; $n -ge 1; $n--) { $text = Set-IniValue $text 'HotButtons10' "Page1Button$n" ('E' + (107 + $n) + ',@-1,0000000000000000,0,') }
                 [IO.File]::WriteAllText($ini.FullName, $text, $enc)
                 Write-Host "  filled the Bot Commands window for $name" -ForegroundColor Green
             }
-            Add-Content -LiteralPath $done2File $name
+            if (-not $gameOpen) { Add-Content -LiteralPath $done2File $name }
         }
     }
 }
