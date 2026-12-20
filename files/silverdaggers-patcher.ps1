@@ -45,6 +45,20 @@ try {
         & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $eq 'silverdaggers-patcher.ps1') -BaseUrl $BaseUrl -Relaunched
         exit
     }
+    # Silver Daggers Guild Hall (Dec 20): guildhall.s3d / _obj / _chr are the Halls of Honor building under the Guild
+    # Hall's name (the real hohonora.* files are untouched). The stock Guild Hall's own newer-format files would be loaded
+    # instead of them, so they are moved into silverdaggers-backup\ (put them back from there to undo).
+    if (Test-Path -LiteralPath (Join-Path $eq 'guildhall.s3d')) {
+        foreach ($old in @('guildhall.eqg', 'guildhall.zon', 'guildhall_assets.txt', 'guildhall_environmentemitters.txt')) {
+            $p = Join-Path $eq $old
+            if (Test-Path -LiteralPath $p) {
+                $b = Join-Path $backup $old
+                if (-not (Test-Path $backup)) { New-Item -ItemType Directory -Force $backup | Out-Null }
+                if (Test-Path -LiteralPath $b) { Remove-Item -LiteralPath $p -Force } else { Move-Item -LiteralPath $p $b }
+                Write-Host "  stored the stock $old in silverdaggers-backup"; $changed++
+            }
+        }
+    }
     # One-time client fix: some RoF2 copies ship gequip5.s3d renamed to gequip5_original.s3d (missing weapon and armor models).
     $g5 = Join-Path $eq 'gequip5.s3d'; $g5o = Join-Path $eq 'gequip5_original.s3d'
     if (-not (Test-Path -LiteralPath $g5) -and (Test-Path -LiteralPath $g5o)) { Rename-Item -LiteralPath $g5o 'gequip5.s3d'; Write-Host '  fixed gequip5.s3d'; $changed++ }
