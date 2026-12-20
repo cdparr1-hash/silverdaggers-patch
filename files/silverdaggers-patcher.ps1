@@ -90,7 +90,7 @@ try {
         $doneFile = Join-Path $eq 'silverdaggers-botui.txt'
         $done = @(); if (Test-Path -LiteralPath $doneFile) { $done = @(Get-Content -LiteralPath $doneFile) }
         $botButtons = @(
-            @('Attack', '^attack spawned'), @('Hold', '^hold spawned'), @('Release', '^release spawned'), @('Follow', '^follow spawned'),
+            @('Attack', '^attack spawned'), @('Hold', '^hold spawned'), @('Make Bot', '#makebot'), @('Follow', '^follow spawned'),
             @('Guard', '^guard spawned'), @('Summon', '^botsummon spawned'), @('Heal', '^cast regularheals'), @('Rez', '^cast resurrects'),
             @('Cure', '^cast cures'), @('Slow', '^cast slows'), @('Mez', '^cast mez'), @('Menu', '^menu'))
         $enc = New-Object Text.UTF8Encoding $false
@@ -152,6 +152,15 @@ try {
                 $text = Set-IniValue $text 'Socials' 'Page10Button1Line2' '^attack spawned'
                 [IO.File]::WriteAllText($ini.FullName, $text, $enc)
                 Write-Host ('  Attack button now clears hold first for ' + ($ini.Name -replace '_silverdaggers\.ini$', '')) -ForegroundColor Green
+            }
+            # Dec 20: Release did the same as Attack (which now clears hold), so that button became Make Bot (#makebot,
+            # the step-by-step bot maker). Only a Release button that is still exactly our original one is changed.
+            $text = [IO.File]::ReadAllText($ini.FullName)
+            if ($text -match '(?m)^Page10Button3Name=Release\s*$' -and $text -match '(?m)^Page10Button3Line1=\^release spawned\s*$' -and $text -notmatch '(?m)^Page10Button3Line2=') {
+                $text = Set-IniValue $text 'Socials' 'Page10Button3Name' 'Make Bot'
+                $text = Set-IniValue $text 'Socials' 'Page10Button3Line1' '#makebot'
+                [IO.File]::WriteAllText($ini.FullName, $text, $enc)
+                Write-Host ('  Release button is now Make Bot for ' + ($ini.Name -replace '_silverdaggers\.ini$', '')) -ForegroundColor Green
             }
         }
     }
