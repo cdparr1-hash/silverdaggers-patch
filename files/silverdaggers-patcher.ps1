@@ -109,8 +109,14 @@ try {
         $enc = New-Object Text.UTF8Encoding $false
         foreach ($ini in @(Get-ChildItem -LiteralPath $eq -Filter '*_silverdaggers.ini' | Where-Object { $_.Name -notlike 'UI_*' })) {
             $name = $ini.Name -replace '_silverdaggers\.ini$', ''
-            if ($done -contains $name) { continue }
             $ui = Join-Path $eq ('UI_' + $ini.Name)
+            # Dec 20: "done" is not forever. A character whose settings files were reset (no page 10 socials, or the UI
+            # file lost the skin) is set up again; one that still has them is left alone.
+            if ($done -contains $name) {
+                $hasSocials = ([IO.File]::ReadAllText($ini.FullName)) -match '(?m)^Page10Button\d+'
+                $hasSkin = (-not (Test-Path -LiteralPath $ui)) -or (([IO.File]::ReadAllText($ui)) -match '(?m)^UISkin=SilverDaggers\s*$')
+                if ($hasSocials -and $hasSkin) { continue }
+            }
             $bdir = Join-Path $backup 'ini'; if (-not (Test-Path $bdir)) { New-Item -ItemType Directory -Force $bdir | Out-Null }
             foreach ($f in @($ini.FullName, $ui)) { if (Test-Path -LiteralPath $f) { $b = Join-Path $bdir ((Split-Path $f -Leaf) + '.before-botui'); if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $f $b } } }
             $text = [IO.File]::ReadAllText($ini.FullName)
@@ -143,10 +149,11 @@ try {
         $done2 = @(); if (Test-Path -LiteralPath $done2File) { $done2 = @(Get-Content -LiteralPath $done2File) }
         foreach ($ini in @(Get-ChildItem -LiteralPath $eq -Filter '*_silverdaggers.ini' | Where-Object { $_.Name -notlike 'UI_*' })) {
             $name = $ini.Name -replace '_silverdaggers\.ini$', ''
-            if ($done2 -contains $name) { continue }
             $text = [IO.File]::ReadAllText($ini.FullName)
             if ($text -notmatch '(?m)^Page10Button1Name=') { continue }   # social buttons not set up yet
             $m = [regex]::Match($text, '(?ms)^\[HotButtons10\]\r?\n(.*?)(?=^\[|\z)')
+            # Dec 20: a character on the done list whose bot hotbar is empty again (settings reset) is filled again
+            if ($done2 -contains $name -and $m.Success -and $m.Groups[1].Value -match '(?m)^Page1Button\d+=') { continue }
             if (-not ($m.Success -and $m.Groups[1].Value -match '(?m)^Page1Button\d+=')) {
                 $bdir = Join-Path $backup 'ini'; if (-not (Test-Path $bdir)) { New-Item -ItemType Directory -Force $bdir | Out-Null }
                 $b = Join-Path $bdir ($ini.Name + '.before-botui2'); if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $ini.FullName $b }
