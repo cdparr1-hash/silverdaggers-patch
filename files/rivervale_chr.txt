@@ -1,0 +1,9 @@
+8
+rtn,rtn
+cst,cst
+bse,bse
+mud,mud
+box,box_chr
+zom,unrest_chr
+zof,unrest_chr
+ghu,unrest_chr

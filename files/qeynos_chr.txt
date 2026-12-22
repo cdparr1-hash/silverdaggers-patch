@@ -1,0 +1,7 @@
+6
+rtn,rtn
+pma,pma
+shi,shi
+zom,unrest_chr
+zof,unrest_chr
+ghu,unrest_chr

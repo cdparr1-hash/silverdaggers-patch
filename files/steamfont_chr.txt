@@ -1,4 +1,4 @@
-12
+14
 zof,unrest_chr
 qcm,qeynos_chr
 dru,hateplaneb_chr
@@ -11,3 +11,5 @@ pma,pma
 mmy,mmy_chr
 hrp,hrp
 cwg,cwg
+zom,unrest_chr
+ghu,unrest_chr
