@@ -15,6 +15,17 @@ function Get-Sha($path) { if (Test-Path -LiteralPath $path) { (Get-FileHash -Lit
 Write-Host 'Silver Daggers - checking for updates...' -ForegroundColor Cyan
 try {
     if (-not (Test-Path (Join-Path $eq 'eqgame.exe'))) { throw 'This file must be in your EverQuest folder (next to eqgame.exe).' }
+    # Dec 22: GitHub serves "main" from a cache up to 5 minutes old (and ignores ?nocache). Ask for the newest commit and
+    # download exactly that one; if that fails, use "main" as before.
+    if ($BaseUrl -match '^https://raw\.githubusercontent\.com/([^/]+/[^/]+)/main$') {
+        $repo = $Matches[1]
+        try {
+            $api = New-Object Net.WebClient
+            $api.Headers['User-Agent'] = 'SilverDaggersPatcher'; $api.Headers['Accept'] = 'application/vnd.github.sha'
+            $sha1 = $api.DownloadString("https://api.github.com/repos/$repo/commits/main").Trim()
+            if ($sha1 -match '^[0-9a-f]{40}$') { $BaseUrl = "https://raw.githubusercontent.com/$repo/$sha1" }
+        } catch {}
+    }
     $listUrl = "$BaseUrl/filelist.txt"
     if ($BaseUrl -like 'http*') { $listUrl += "?nocache=$([DateTime]::UtcNow.Ticks)" }
     $list = $web.DownloadString($listUrl)
