@@ -1,0 +1,24 @@
+9260^1^Answered Prayers^0
+9260^4^Your healing spells gain an additional 3, 6, and 9 percent chance to land as an exceptional heal.^0
+9261^1^Swift Mercy^0
+9261^4^This ability reduces the casting time of your direct healing spells by 5, 10, and 15 percent.^0
+9262^1^Predator's Precision^0
+9262^4^This ability raises your chance to score a critical hit with every weapon, bows included, by 10, 20, and 30 percent.^0
+9263^1^Dark Hunger^0
+9263^4^This ability increases the damage of your lifetap spells, and the health they return to you, by 10, 20, and 30 percent.^0
+9264^1^Wrath of the Wilds^0
+9264^4^This ability grants your damage spells an additional 3, 6, and 9 percent chance to score a critical hit.^0
+9265^1^Resonant Performance^0
+9265^4^This ability strengthens your songs, both sung and played on any instrument, by 1, 2, and 3 points of instrument skill modifier, and raises the limit on that modifier by the same amount.^0
+9266^1^Insistent Spirits^0
+9266^4^This ability makes your harmful spells, such as slows and poisons, harder to resist. Each rank increases the effect.^0
+9267^1^Lingering Decay^0
+9267^4^This ability increases the damage of your damage over time spells by 5, 10, and 15 percent.^0
+9268^1^Arcane Devastation^0
+9268^4^This ability grants your damage spells an additional 3, 6, and 9 percent chance to score a critical hit.^0
+9269^1^Elemental Fortitude^0
+9269^4^This ability increases the maximum health of your summoned pets by 5, 10, and 15 percent and makes them harder to hurt in melee. Resummon your pet after buying a rank.^0
+9270^1^Overwhelming Mind^0
+9270^4^This ability makes your harmful spells, such as mesmerizes, slows and Tashan, harder to resist. Each rank increases the effect.^0
+9271^1^Savage Bond^0
+9271^4^This ability grants your warder an additional 3, 6, and 9 percent chance to flurry, striking extra times.^0

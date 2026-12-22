@@ -80,6 +80,38 @@ catch {
     Start-Sleep 5
 }
 
+# Silver Daggers names and descriptions (Dec 22): silverdaggers-dbstr.txt holds our own id^type^text lines. They are added
+# to this client's own dbstr_us.txt (or replaced there), every other line stays exactly as it was. Original kept once in
+# silverdaggers-backup\. Latin-1 keeps every byte of the file unchanged.
+try {
+    $ours = Join-Path $eq 'silverdaggers-dbstr.txt'; $dbstr = Join-Path $eq 'dbstr_us.txt'
+    if ((Test-Path -LiteralPath $ours) -and (Test-Path -LiteralPath $dbstr)) {
+        $latin = [Text.Encoding]::GetEncoding(28591)
+        $old = [IO.File]::ReadAllText($dbstr, $latin); $new = $old
+        foreach ($l in [IO.File]::ReadAllLines($ours, $latin)) {
+            if ($l -notmatch '^(\d+\^\d+\^)') { continue }
+            $key = $Matches[1]
+            $at = if ($new.StartsWith($key, [StringComparison]::Ordinal)) { 0 } else { $p = $new.IndexOf("`n$key", [StringComparison]::Ordinal); if ($p -ge 0) { $p + 1 } else { -1 } }
+            if ($at -ge 0) {
+                $end = $new.IndexOf("`n", $at); if ($end -lt 0) { $end = $new.Length }
+                $was = $new.Substring($at, $end - $at).TrimEnd("`r")
+                if ($was -cne $l) { $new = $new.Substring(0, $at) + $l + $new.Substring($at + $was.Length) }
+            } else {
+                if (-not $new.EndsWith("`n")) { $new += "`r`n" }
+                $new += "$l`r`n"
+            }
+        }
+        if ($new -cne $old) {
+            $b = Join-Path $backup 'dbstr_us.txt'
+            if (-not (Test-Path -LiteralPath $b)) { New-Item -ItemType Directory -Force $backup | Out-Null; Copy-Item -LiteralPath $dbstr $b }
+            [IO.File]::WriteAllText("$dbstr.new", $new, $latin)
+            Move-Item -LiteralPath "$dbstr.new" $dbstr -Force
+            Write-Host '  updated the Silver Daggers names and descriptions' -ForegroundColor Green
+        }
+    }
+}
+catch { Write-Host "Names and descriptions not updated: $($_.Exception.Message)" -ForegroundColor Yellow }
+
 # Bot Commands window (Dec 20). Once per character: add 12 bot command buttons on Actions > Socials page 10, switch the
 # character to the SilverDaggers UI skin (default UI plus a titled "Bot Commands" hotbar 10) and show that window.
 # Socials already on page 10
