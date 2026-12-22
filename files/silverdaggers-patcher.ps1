@@ -29,7 +29,7 @@ try {
     $listUrl = "$BaseUrl/filelist.txt"
     if ($BaseUrl -like 'http*') { $listUrl += "?nocache=$([DateTime]::UtcNow.Ticks)" }
     $list = $web.DownloadString($listUrl)
-    $changed = 0
+    $changed = 0; $inUse = 0
     foreach ($line in ($list -split "`r?`n")) {
         if ($line -notmatch '^([0-9a-f]{64})\s+(\S.*)$') { continue }
         $sha = $Matches[1]; $rel = $Matches[2].Trim()
@@ -46,7 +46,14 @@ try {
             $b = Join-Path $backup $rel
             if (-not (Test-Path -LiteralPath $b)) { New-Item -ItemType Directory -Force (Split-Path $b -Parent) | Out-Null; Copy-Item -LiteralPath $dest $b }
         }
-        Move-Item -LiteralPath $tmp $dest -Force
+        # Dec 22: a file an open EverQuest window is using can't be replaced. Skip it, carry on with the rest, say so below.
+        try { Move-Item -LiteralPath $tmp $dest -Force }
+        catch {
+            Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue
+            if (-not (Test-Path -LiteralPath $dest)) { throw }
+            Write-Host "  $rel is in use, skipped for now" -ForegroundColor Yellow
+            $inUse++; continue
+        }
         $changed++
         if ($rel -eq 'silverdaggers-patcher.ps1') { $selfUpdated = $true }
     }
@@ -83,7 +90,12 @@ try {
             }
         }
     }
-    if ($changed) { Write-Host "Updated $changed file(s)." -ForegroundColor Green } else { Write-Host 'Everything is up to date.' -ForegroundColor Green }
+    if ($inUse) {
+        Write-Host "$inUse file(s) could not be updated because EverQuest is still open." -ForegroundColor Yellow
+        Write-Host 'To get them: close every EverQuest window, then start Play Silver Daggers again.' -ForegroundColor Yellow
+        Start-Sleep 6
+    }
+    if ($changed) { Write-Host "Updated $changed file(s)." -ForegroundColor Green } elseif (-not $inUse) { Write-Host 'Everything is up to date.' -ForegroundColor Green }
 }
 catch {
     Write-Host "Could not update: $($_.Exception.Message)" -ForegroundColor Yellow
