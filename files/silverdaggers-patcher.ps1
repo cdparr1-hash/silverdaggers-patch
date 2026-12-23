@@ -150,22 +150,25 @@ function Set-IniValue([string]$text, [string]$section, [string]$key, [string]$va
     $lines.Insert($start + 1, "$key=$value")
     return $lines -join "`r`n"
 }
-# Spell effects (Dec 23): show everybody's spell effects, bots and mobs included. The game's own default is "My spells" only
-# (Options > Display > Advanced > Particles > On For). Once, so anyone can turn it down again afterwards.
-# Marker: silverdaggers-spelleffects.txt. An open game writes its own settings back on exit, so then it is tried again next time.
+# Spell effects, undone (Dec 23): for a few hours the launcher turned on everybody's spell effects, which nobody had asked for.
+# Puts back the player's own two settings from the copy made then, unless they changed them since. Nothing else is touched.
 try {
     $fxMark = Join-Path $eq 'silverdaggers-spelleffects.txt'; $fxIni = Join-Path $eq 'eqclient.ini'
-    if ((Test-Path -LiteralPath $fxIni) -and -not (Test-Path -LiteralPath $fxMark) -and -not (Get-Process eqgame -ErrorAction SilentlyContinue)) {
-        $latin1 = [Text.Encoding]::GetEncoding(28591)
-        $old = [IO.File]::ReadAllText($fxIni, $latin1); $new = $old
-        foreach ($k in 'SpellParticleCastFilter', 'ActorParticleCastFilter') { $new = Set-IniValue $new 'Defaults' $k '24' }
-        if ($new -cne $old) {
-            $bdir = Join-Path $backup 'ini'; if (-not (Test-Path $bdir)) { New-Item -ItemType Directory -Force $bdir | Out-Null }
-            $b = Join-Path $bdir 'eqclient.ini.before-spelleffects'; if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $fxIni $b }
-            [IO.File]::WriteAllText($fxIni, $new, $latin1)
-            Write-Host '  turned on spell effects for everyone around you' -ForegroundColor Green
+    $fxOld = Join-Path (Join-Path $backup 'ini') 'eqclient.ini.before-spelleffects'
+    if ((Test-Path -LiteralPath $fxMark) -and (Get-Content -LiteralPath $fxMark -TotalCount 1) -eq 'done' -and -not (Get-Process eqgame -ErrorAction SilentlyContinue)) {
+        if ((Test-Path -LiteralPath $fxIni) -and (Test-Path -LiteralPath $fxOld)) {
+            $latin1 = [Text.Encoding]::GetEncoding(28591)
+            $old = [IO.File]::ReadAllText($fxIni, $latin1); $new = $old; $was = [IO.File]::ReadAllText($fxOld, $latin1)
+            foreach ($k in 'SpellParticleCastFilter', 'ActorParticleCastFilter') {
+                $m = [regex]::Match($was, "(?m)^$k=(\d+)")
+                if ($m.Success -and $new -match "(?m)^$k=24\s*$") { $new = Set-IniValue $new 'Defaults' $k $m.Groups[1].Value }
+            }
+            if ($new -cne $old) {
+                [IO.File]::WriteAllText($fxIni, $new, $latin1)
+                Write-Host '  put your spell effects setting back the way it was' -ForegroundColor Green
+            }
         }
-        Set-Content -LiteralPath $fxMark 'done'
+        Set-Content -LiteralPath $fxMark 'undone'
     }
 }
 catch { Write-Host "Spell effects setting skipped: $($_.Exception.Message)" -ForegroundColor Yellow }
