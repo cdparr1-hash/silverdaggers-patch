@@ -135,6 +135,26 @@ try {
 }
 catch { Write-Host "Names and descriptions not updated: $($_.Exception.Message)" -ForegroundColor Yellow }
 
+# Graphics pack fix (Dec 23): some new monsters come in several colors, and the game only shows them when their section in
+# Resources\moddat.ini has BDSEnable=1. Adds that line where the section exists without it. Players without the pack: nothing happens.
+try {
+    $mod = Join-Path $eq 'Resources\moddat.ini'
+    if (Test-Path -LiteralPath $mod) {
+        $latin = [Text.Encoding]::GetEncoding(28591)
+        $old = [IO.File]::ReadAllText($mod, $latin); $new = $old
+        foreach ($tag in @('DGV')) {
+            $m = [regex]::Match($new, "(?ms)^\[$tag\][ \t]*\r?\n(.*?)(?=^\[|\z)")
+            if ($m.Success -and $m.Groups[1].Value -notmatch '(?m)^BDSEnable=') { $new = $new.Insert($m.Groups[1].Index, "BDSEnable=1`r`n") }
+        }
+        if ($new -cne $old) {
+            [IO.File]::WriteAllText("$mod.new", $new, $latin)
+            Move-Item -LiteralPath "$mod.new" $mod -Force
+            Write-Host '  updated the new monster colors' -ForegroundColor Green
+        }
+    }
+}
+catch { Write-Host "Monster colors not updated: $($_.Exception.Message)" -ForegroundColor Yellow }
+
 # Bot Commands window (Dec 20). Once per character: add 12 bot command buttons on Actions > Socials page 10, switch the
 # character to the SilverDaggers UI skin (default UI plus a titled "Bot Commands" hotbar 10) and show that window.
 # Socials already on page 10
