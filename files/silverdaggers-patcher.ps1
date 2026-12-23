@@ -150,6 +150,39 @@ function Set-IniValue([string]$text, [string]$section, [string]$key, [string]$va
     $lines.Insert($start + 1, "$key=$value")
     return $lines -join "`r`n"
 }
+# Temple bot buttons (Dec 22): one named button per Temple bot (summon it, invite it), once, for the test character Temple.
+# Only on a computer Vassek plays from. Socials page 9 and page 2 of the main hot bar, each only if that page is empty.
+# Marker: silverdaggers-temple.txt (delete it to do this again).
+try {
+    $tMark = Join-Path $eq 'silverdaggers-temple.txt'; $tIni = Join-Path $eq 'Temple_silverdaggers.ini'
+    if ((Test-Path -LiteralPath (Join-Path $eq 'Vassek_silverdaggers.ini')) -and -not (Test-Path -LiteralPath $tMark)) {
+        $t = ''
+        if (Test-Path -LiteralPath $tIni) {
+            $t = [IO.File]::ReadAllText($tIni)
+            $bdir = Join-Path $backup 'ini'; if (-not (Test-Path $bdir)) { New-Item -ItemType Directory -Force $bdir | Out-Null }
+            $b = Join-Path $bdir 'Temple_silverdaggers.ini.before-temple'; if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $tIni $b }
+        }
+        if ($t -notmatch '(?m)^Page9Button\d+') {
+            $tBots = 'Templecleric', 'Templeshaman', 'Templebard', 'Templechanter', 'Templerogue', 'Templezerker', 'Templewizard', 'Templenecro'
+            $m = [regex]::Match($t, '(?ms)^\[HotButtons\]\r?\n(.*?)(?=^\[|\z)')
+            $barFree = -not ($m.Success -and $m.Groups[1].Value -match '(?m)^Page2Button\d+=')
+            for ($n = $tBots.Count; $n -ge 1; $n--) {
+                $bot = $tBots[$n - 1]
+                $t = Set-IniValue $t 'Socials' "Page9Button${n}Line3" "/invite $bot"
+                $t = Set-IniValue $t 'Socials' "Page9Button${n}Line2" '/pause 3'
+                $t = Set-IniValue $t 'Socials' "Page9Button${n}Line1" "#bot spawn $bot"
+                $t = Set-IniValue $t 'Socials' "Page9Button${n}Color" '0'
+                $t = Set-IniValue $t 'Socials' "Page9Button${n}Name" $bot
+                if ($barFree) { $t = Set-IniValue $t 'HotButtons' "Page2Button$n" ('E' + (95 + $n) + ',@-1,0000000000000000,0,') }
+            }
+            [IO.File]::WriteAllText($tIni, $t, (New-Object Text.UTF8Encoding $false))
+            Write-Host '  added the named bot buttons for Temple' -ForegroundColor Green
+        }
+        if (-not (Get-Process eqgame -ErrorAction SilentlyContinue)) { Set-Content -LiteralPath $tMark 'done' }
+    }
+}
+catch { Write-Host "Temple bot buttons skipped: $($_.Exception.Message)" -ForegroundColor Yellow }
+
 try {
     # Runs even when another EverQuest window is open (two-boxing). A character that is in game right now may save over
     # these changes when it camps, so a character only counts as done when this ran with no EverQuest open.
