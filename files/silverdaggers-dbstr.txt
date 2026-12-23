@@ -22,3 +22,5 @@
 9270^4^This ability makes your harmful spells, such as mesmerizes, slows and Tashan, harder to resist. Each rank increases the effect.^0
 9271^1^Savage Bond^0
 9271^4^This ability grants your warder an additional 3, 6, and 9 percent chance to flurry, striking extra times.^0
+9272^1^Era Mastery^0
+9272^4^Raises the most your strength, stamina, agility, dexterity, wisdom, intelligence and charisma can reach. It grows by itself with every era you unlock, for you and your bots.^0
