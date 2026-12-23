@@ -1,7 +1,7 @@
 # Silver Daggers - Update & Play
 # Downloads any new or changed Silver Daggers client files, then starts EverQuest.
 # Started by "Play Silver Daggers.bat" in the EverQuest folder. Originals of replaced files are kept in silverdaggers-backup\
-param([string]$BaseUrl = 'https://raw.githubusercontent.com/cdparr1-hash/silverdaggers-patch/main', [switch]$Relaunched)
+param([string]$BaseUrl = 'https://raw.githubusercontent.com/cdparr1-hash/silverdaggers-patch/main', [switch]$Relaunched, [switch]$NoWait)
 $ErrorActionPreference = 'Stop'
 $eq = $PSScriptRoot
 $Host.UI.RawUI.WindowTitle = 'Silver Daggers - Update & Play'
@@ -60,7 +60,7 @@ try {
     # This patcher just updated itself: run the new version now (once), so its new steps happen in this same start.
     if ($selfUpdated -and -not $Relaunched) {
         Write-Host 'The updater itself was updated - continuing with the new version...' -ForegroundColor Cyan
-        & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $eq 'silverdaggers-patcher.ps1') -BaseUrl $BaseUrl -Relaunched
+        & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $eq 'silverdaggers-patcher.ps1') -BaseUrl $BaseUrl -Relaunched $(if ($NoWait) { '-NoWait' })
         exit
     }
     # Silver Daggers Guild Hall (Dec 20, take 2): the hall is now the third live guild hall's building, shipped above as
@@ -99,7 +99,7 @@ try {
 }
 catch {
     Write-Host "Could not update: $($_.Exception.Message)" -ForegroundColor Yellow
-    Write-Host 'Starting the game anyway in 5 seconds...'
+    Write-Host 'Going on without updates in 5 seconds...'
     Start-Sleep 5
 }
 
@@ -134,6 +134,18 @@ try {
     }
 }
 catch { Write-Host "Names and descriptions not updated: $($_.Exception.Message)" -ForegroundColor Yellow }
+
+# The new armor, weapons and monsters: made from the player's own live EverQuest, or already there from the graphics pack.
+# Without them the game does not start.
+$go = $false
+$gfx = Join-Path $eq 'silverdaggers-graphics.ps1'
+$have = { (Test-Path (Join-Path $eq 'sdblackdarkelfplate.eqg')) -and (Test-Path (Join-Path $eq 'sdplainclothtan.eqg')) }
+try {
+    if ((Test-Path $gfx) -and (Test-Path (Join-Path $eq 'silverdaggers-graphics.dat'))) { $go = [bool](@(& $gfx -Game $eq) | Select-Object -Last 1) }
+    else { $go = & $have; if (-not $go) { Write-Host 'The new graphics are missing and could not be downloaded. Check your internet connection and start again.' -ForegroundColor Yellow } }
+}
+catch { Write-Host "Could not check the new graphics: $($_.Exception.Message)" -ForegroundColor Yellow; $go = & $have }
+if (-not $go) { Write-Host ''; Write-Host 'The game was not started.' -ForegroundColor Yellow; if (-not $NoWait) { [void](Read-Host 'Press Enter to close') }; exit 1 }
 
 # Graphics pack fix (Dec 23): some new monsters come in several colors, and the game only shows them when their section in
 # Resources\moddat.ini has BDSEnable=1. Adds that line where the section exists without it. Players without the pack: nothing happens.
