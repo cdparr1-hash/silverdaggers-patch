@@ -150,6 +150,26 @@ function Set-IniValue([string]$text, [string]$section, [string]$key, [string]$va
     $lines.Insert($start + 1, "$key=$value")
     return $lines -join "`r`n"
 }
+# Spell effects (Dec 23): show everybody's spell effects, bots and mobs included. The game's own default is "My spells" only
+# (Options > Display > Advanced > Particles > On For). Once, so anyone can turn it down again afterwards.
+# Marker: silverdaggers-spelleffects.txt. An open game writes its own settings back on exit, so then it is tried again next time.
+try {
+    $fxMark = Join-Path $eq 'silverdaggers-spelleffects.txt'; $fxIni = Join-Path $eq 'eqclient.ini'
+    if ((Test-Path -LiteralPath $fxIni) -and -not (Test-Path -LiteralPath $fxMark) -and -not (Get-Process eqgame -ErrorAction SilentlyContinue)) {
+        $latin1 = [Text.Encoding]::GetEncoding(28591)
+        $old = [IO.File]::ReadAllText($fxIni, $latin1); $new = $old
+        foreach ($k in 'SpellParticleCastFilter', 'ActorParticleCastFilter') { $new = Set-IniValue $new 'Defaults' $k '24' }
+        if ($new -cne $old) {
+            $bdir = Join-Path $backup 'ini'; if (-not (Test-Path $bdir)) { New-Item -ItemType Directory -Force $bdir | Out-Null }
+            $b = Join-Path $bdir 'eqclient.ini.before-spelleffects'; if (-not (Test-Path -LiteralPath $b)) { Copy-Item -LiteralPath $fxIni $b }
+            [IO.File]::WriteAllText($fxIni, $new, $latin1)
+            Write-Host '  turned on spell effects for everyone around you' -ForegroundColor Green
+        }
+        Set-Content -LiteralPath $fxMark 'done'
+    }
+}
+catch { Write-Host "Spell effects setting skipped: $($_.Exception.Message)" -ForegroundColor Yellow }
+
 # Temple bot buttons (Dec 22): one named button per Temple bot (summon it, invite it), once, for the test character Temple.
 # Only on a computer Vassek plays from. Socials page 9 and page 2 of the main hot bar, each only if that page is empty.
 # Marker: silverdaggers-temple.txt (delete it to do this again).
