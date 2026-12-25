@@ -24,3 +24,53 @@
 9271^4^This ability grants your warder an additional 3, 6, and 9 percent chance to flurry, striking extra times.^0
 9272^1^Era Mastery^0
 9272^4^Raises the most your strength, stamina, agility, dexterity, wisdom, intelligence and charisma can reach. It grows by itself with every era you unlock, for you and your bots.^0
+9290^6^Dominates a monster for good: it stays yours until it dies, you let it go, or you leave.^0
+9291^6^Shatters the mind of one enemy.^0
+9292^6^A whole group of monsters falls into a deep dream. The first hits on each of them do not wake it.^0
+9293^6^Your whole group shares one dream: it soaks up damage and gives mana back.^0
+9294^6^A thin dream around the group soaks up a little damage.^0
+9295^6^Still half asleep: attacks slowly.^0
+9273^1^Mindbreaker^0
+9273^4^You are a Mindbreaker. Your charms are 10 percent less likely to break, and the other Mindbreaker abilities are open to you.^0
+9274^1^Shatter Mind^0
+9274^4^Strikes one enemy for 4500, 5500, and 6500 damage. Your own pet is never harmed.^0
+9274^2^Shatter^0
+9274^3^Mind^0
+9275^1^Cruel Master^0
+9275^4^Your pets, charmed ones too, land critical hits 10, 20, and 30 percent of the time and strike extra times 5, 10, and 15 percent of the time.^0
+9276^1^Long Leash^0
+9276^4^Your charms last 20, 40, and 60 percent longer and are 10, 20, and 30 percent less likely to break early.^0
+9277^1^Parting Shock^0
+9277^4^A charmed monster that breaks free is stunned for 3, 6, and 9 seconds.^0
+9278^1^Rending Thoughts^0
+9278^4^Your direct damage spells hit 5, 10, and 15 percent harder.^0
+9279^1^Puppet's Armor^0
+9279^4^Your pets, charmed ones too, take less damage from hits.^0
+9280^1^Splintered Thoughts^0
+9280^4^Shatter Mind is ready 30, 60, and 90 seconds sooner.^0
+9281^1^Dreamweaver^0
+9281^4^You are a Dreamweaver. You have 300 more mana, and the other Dreamweaver abilities are open to you.^0
+9282^1^Waking Dream^0
+9282^4^Puts a whole group of monsters up to level 75 to sleep. The first 1, 2, and 3 hits on each of them do not wake it.^0
+9282^2^Waking^0
+9282^3^Dream^0
+9283^1^Shared Dream^0
+9283^4^For one minute a dream shields everyone in your group from 1500, 2000, and 2500 damage and gives them 60, 80, and 100 mana every six seconds.^0
+9283^2^Shared^0
+9283^3^Dream^0
+9284^1^Deep Slumber^0
+9284^4^Your mesmerize spells last 10, 20, and 30 percent longer.^0
+9285^1^Dreamguard^0
+9285^4^Casting a mesmerize spell puts a shield on your group that soaks up 250, 400, and 600 damage each.^0
+9286^1^Soft Landing^0
+9286^4^A monster woken by a hit attacks 40, 50, and 60 percent slower for a few seconds.^0
+9287^1^Quiet Dreams^0
+9287^4^Your spells anger monsters 10, 20, and 30 percent less.^0
+9288^1^Lucid Mind^0
+9288^4^You have 400, 800, and 1200 more mana and gain 3, 6, and 9 more every six seconds.^0
+9289^1^Hastened Dreams^0
+9289^4^Waking Dream is ready 20, 40, and 60 seconds sooner, and Shared Dream 50, 100, and 150 seconds sooner.^0
+9296^1^Dire Charm^0
+9296^2^Dire^0
+9296^3^Charm^0
+9296^4^Charms a monster for good. The first rank works up to level 46. Mindbreakers go on to level 66, 68, and 70.^0
