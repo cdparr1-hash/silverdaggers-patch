@@ -147,6 +147,29 @@ try {
 catch { Write-Host "Could not check the new graphics: $($_.Exception.Message)" -ForegroundColor Yellow; $go = & $have }
 if (-not $go) { Write-Host ''; Write-Host 'The game was not started.' -ForegroundColor Yellow; if (-not $NoWait) { [void](Read-Host 'Press Enter to close') }; exit 1 }
 
+# Our loot window (Dec 25): the game only loads window files that are named in EQUI.xml, so add its line there (in every UI skin that
+# has its own list), once. Original kept once in silverdaggers-backup\.
+try {
+    if (Test-Path -LiteralPath (Join-Path $eq 'uifiles\default\EQUI_SDLootWnd.xml')) {
+        $latin = [Text.Encoding]::GetEncoding(28591)
+        foreach ($skin in Get-ChildItem (Join-Path $eq 'uifiles') -Directory) {
+            $ui = Join-Path $skin.FullName 'EQUI.xml'
+            if (-not (Test-Path -LiteralPath $ui)) { continue }
+            $old = [IO.File]::ReadAllText($ui, $latin)
+            if ($old -match 'EQUI_SDLootWnd\.xml') { continue }
+            $m = [regex]::Match($old, '[ \t]*</Composite>')
+            if (-not $m.Success) { continue }
+            $eol = if ($old.Contains("`r`n")) { "`r`n" } else { "`n" }
+            $b = Join-Path $backup "uifiles\$($skin.Name)\EQUI.xml"
+            if (-not (Test-Path -LiteralPath $b)) { New-Item -ItemType Directory -Force (Split-Path $b -Parent) | Out-Null; Copy-Item -LiteralPath $ui $b }
+            [IO.File]::WriteAllText("$ui.new", $old.Insert($m.Index, "`t`t<Include>EQUI_SDLootWnd.xml</Include>$eol"), $latin)
+            Move-Item -LiteralPath "$ui.new" $ui -Force
+            Write-Host "  added the loot window to the $($skin.Name) UI" -ForegroundColor Green
+        }
+    }
+}
+catch { Write-Host "Loot window not added: $($_.Exception.Message)" -ForegroundColor Yellow }
+
 # Graphics pack fix (Dec 23): some new monsters come in several colors, and the game only shows them when their section in
 # Resources\moddat.ini has BDSEnable=1. Adds that line where the section exists without it. Players without the pack: nothing happens.
 try {

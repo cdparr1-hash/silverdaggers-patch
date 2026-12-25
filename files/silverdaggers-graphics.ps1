@@ -46,7 +46,11 @@ public class SdGraphics{
  string G(SdFile f){return Path.Combine(game,f.Path);}
  // sizes of what we made ourselves (a rebuilt archive can be packed a little differently than the one in the pack)
  Dictionary<string,long> Mine(){var o=new Dictionary<string,long>(StringComparer.OrdinalIgnoreCase);if(File.Exists(State))foreach(var l in File.ReadAllLines(State)){var p=l.Split('\t');long v;if(p.Length==3&&p[0]=="made"&&long.TryParse(p[2],out v))o[p[1]]=v;}return o;}
- List<SdFile> Need(){var mine=Keepers??Mine();var o=new List<SdFile>();foreach(var f in Files.Where(x=>!x.List)){var i=new FileInfo(G(f));long s;if(i.Exists&&(i.Length==f.Size||mine.TryGetValue(f.Path,out s)&&s==i.Length))continue;o.Add(f);}return o;}
+ // after a new recipe: files made from an older one can have the right size and old contents, so look inside
+ HashSet<string> stale=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+ public void Check(){Parallel.ForEach(Files.Where(x=>x.Kind==1||x.Kind==3),new ParallelOptions{MaxDegreeOfParallelism=Math.Max(1,Math.Min(4,Environment.ProcessorCount-1))},f=>{var d=G(f);if(!File.Exists(d))return;bool ok=false;try{if(f.Kind==3)ok=new FileInfo(d).Length==f.Size&&Same(Sha2(File.ReadAllBytes(d)),f.Sha,32);
+   else{var a=new SdPfs(d);ok=a.E.Count==f.Parts.Count&&f.Parts.All(p=>{var b=a.Get(p.Name);return b!=null&&Same(Sha1(b),p.Sum,8);});}}catch(Exception){}if(!ok)lock(stale)stale.Add(f.Path);});}
+ List<SdFile> Need(){var mine=Keepers??Mine();var o=new List<SdFile>();foreach(var f in Files.Where(x=>!x.List)){var i=new FileInfo(G(f));long s;if(!stale.Contains(f.Path)&&i.Exists&&(i.Length==f.Size||mine.TryGetValue(f.Path,out s)&&s==i.Length))continue;o.Add(f);}return o;}
  public int NeedCount(){return Need().Count(x=>x.Kind<2);}
  public long NeedBytes(){return Need().Sum(x=>(long)x.Size);}
  static bool Same(byte[] a,byte[] b,int n){for(int i=0;i<n;i++)if(a[i]!=b[i])return false;return true;}
@@ -65,7 +69,7 @@ public class SdGraphics{
   if(f.Kind==3){File.WriteAllBytes(tmp,f.Data);return true;}
   if(f.Kind==0){foreach(var p in Places(f.Path)){var i=new FileInfo(p);if(!i.Exists||i.Length!=f.Size)continue;var b=File.ReadAllBytes(p);if(!Same(Sha2(b),f.Sha,32))continue;File.WriteAllBytes(tmp,b);return true;}return false;}
   var open=new Dictionary<string,SdPfs>();var o=new Dictionary<string,byte[]>();
-  foreach(var p in f.Parts){byte[] got=null;foreach(var w in Places(p.Src)){SdPfs a;if(!open.TryGetValue(w,out a)){a=null;try{if(File.Exists(w))a=new SdPfs(w);}catch(Exception){}open[w]=a;}if(a==null)continue;byte[] s;try{s=a.Get(p.SrcName);}catch(Exception){continue;}if(s==null)continue;var x=Apply(p,s);if(x!=null&&Same(Sha1(x),p.Sum,8)){got=x;break;}}if(got==null)return false;o[p.Name]=got;}
+  foreach(var p in f.Parts){byte[] got=null;foreach(var w in Places(p.Src)){SdPfs a;if(!open.TryGetValue(w,out a)){a=null;try{if(File.Exists(w))a=new SdPfs(w);}catch(Exception){}open[w]=a;}if(a==null)continue;byte[] s;try{s=a.Get(p.SrcName);}catch(Exception){continue;}if(s==null)continue;var x=Same(Sha1(s),p.Sum,8)?s:Apply(p,s);if(x!=null&&Same(Sha1(x),p.Sum,8)){got=x;break;}}if(got==null)return false;o[p.Name]=got;}
   SdPfs.Pack(tmp,o);return true;}
  static void Put(string tmp,string dest){if(File.Exists(dest)){File.SetAttributes(dest,FileAttributes.Normal);File.Delete(dest);}File.Move(tmp,dest);}
  static string Merge(string old,string add,bool ini){var sb=new StringBuilder(old);if(old.Length>0&&!old.EndsWith("\n"))sb.Append("\r\n");Func<string,string> t=x=>x.TrimEnd('\r','\n');bool any=false;
@@ -77,7 +81,7 @@ public class SdGraphics{
    if(File.Exists(b)||made.Contains(f.Path))return;if(!File.Exists(d)){made.Add(f.Path);File.AppendAllText(log,"new\t"+f.Path+"\r\n");}else{Directory.CreateDirectory(Path.GetDirectoryName(b));File.Copy(d,b+".part",true);File.Move(b+".part",b);}}}
  public void Run(string from){live=from??"";var need=Need();var mine=Mine();Total=need.Count;Done=0;
   // finished files must not count as a source for others before all is done, so big ones go first and every file is checked on its own
-  Parallel.ForEach(need.OrderByDescending(x=>x.Size),new ParallelOptions{MaxDegreeOfParallelism=Math.Max(1,Math.Min(4,Environment.ProcessorCount-1))},f=>{Now=Path.GetFileName(f.Path);var d=G(f);var tmp=d+".sdnew";try{Directory.CreateDirectory(Path.GetDirectoryName(d));if(Make(f,tmp)){Keep(f);Put(tmp,d);lock(gate){mine[f.Path]=new FileInfo(d).Length;Made++;}}else lock(gate)Missing.Add(f.Path);}finally{if(File.Exists(tmp))File.Delete(tmp);Interlocked.Increment(ref done2);Done=done2;}});
+  Parallel.ForEach(need.OrderByDescending(x=>x.Size),new ParallelOptions{MaxDegreeOfParallelism=Math.Max(1,Math.Min(4,Environment.ProcessorCount-1))},f=>{Now=Path.GetFileName(f.Path);var d=G(f);var tmp=d+".sdnew";try{Directory.CreateDirectory(Path.GetDirectoryName(d));if(Make(f,tmp)){Keep(f);Put(tmp,d);lock(gate){mine[f.Path]=new FileInfo(d).Length;lock(stale)stale.Remove(f.Path);Made++;}}else lock(gate)Missing.Add(f.Path);}finally{if(File.Exists(tmp))File.Delete(tmp);Interlocked.Increment(ref done2);Done=done2;}});
   foreach(var f in Files.Where(x=>!x.List)){var i=new FileInfo(G(f));if(i.Exists&&i.Length==f.Size)mine[f.Path]=i.Length;}Keepers=mine;}
  Dictionary<string,long> Keepers;public void Finish(){Write(Keepers,Need().Count==0?Sum:"");}
  int done2;
@@ -112,6 +116,8 @@ function Find-LiveEQ {
 function Test-GameOpen { foreach ($p in Get-Process eqgame -ErrorAction SilentlyContinue) { try { if ((Split-Path $p.Path -Parent).TrimEnd('\') -eq $Game.TrimEnd('\')) { return $true } } catch {} }; return $false }
 
 $g = New-Object SdGraphics $Game, $dat
+if (Test-Path -LiteralPath $state) { Write-Host 'Checking the new graphics...' }
+$g.Check()
 $need = $g.NeedCount()
 $all = @($g.Files | Where-Object { $_.Kind -lt 2 }).Count
 if (Test-GameOpen) {
