@@ -392,3 +392,4 @@
 9724^4^You shrug off up to 5 percent of hostile spells outright and gain 2 magic resistance per rank.^0
 9725^1^Blood of the Pack^0
 9725^4^You gain 25 hit points per rank, up to 250.^0
+158^4^Your illusions are permanent. They never run out, cannot be dispelled, and stay through zoning, death and logging out. Only another illusion or clicking it off ends one.^0
