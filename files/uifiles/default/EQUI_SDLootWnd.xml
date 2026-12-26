@@ -181,7 +181,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>20</CY>
+				<CY>22</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -200,7 +200,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>20</CY>
+				<CY>22</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -219,7 +219,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>20</CY>
+				<CY>22</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -238,7 +238,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>20</CY>
+				<CY>22</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -465,7 +465,7 @@
 				<Y>90</Y>
 			</Location>
 			<Size>
-				<CX>8</CX>
+				<CX>16</CX>
 				<CY>5</CY>
 			</Size>
 			<Hotspot>
@@ -480,12 +480,50 @@
 		<Frames>
 			<Texture>sd_loot01.tga</Texture>
 			<Location>
-				<X>100</X>
+				<X>108</X>
 				<Y>90</Y>
 			</Location>
 			<Size>
-				<CX>10</CX>
+				<CX>16</CX>
 				<CY>5</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_FLeftBottom">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot01.tga</Texture>
+			<Location>
+				<X>127</X>
+				<Y>90</Y>
+			</Location>
+			<Size>
+				<CX>5</CX>
+				<CY>11</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_FRightBottom">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot01.tga</Texture>
+			<Location>
+				<X>135</X>
+				<Y>90</Y>
+			</Location>
+			<Size>
+				<CX>5</CX>
+				<CY>11</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -807,13 +845,13 @@
 			<TopRight>SDL_FTopRight</TopRight>
 			<RightTop>SDL_FRightTop</RightTop>
 			<Right>SDL_FRight</Right>
-			<RightBottom>SDL_FRight</RightBottom>
+			<RightBottom>SDL_FRightBottom</RightBottom>
 			<BottomRight>SDL_FBottomRight</BottomRight>
 			<Bottom>SDL_FBottom</Bottom>
 			<BottomLeft>SDL_FBottomLeft</BottomLeft>
 			<LeftTop>SDL_FLeftTop</LeftTop>
 			<Left>SDL_FLeft</Left>
-			<LeftBottom>SDL_FLeft</LeftBottom>
+			<LeftBottom>SDL_FLeftBottom</LeftBottom>
 			<OverlapLeft>0</OverlapLeft>
 			<OverlapTop>0</OverlapTop>
 			<OverlapRight>0</OverlapRight>
@@ -965,7 +1003,7 @@
 		<LeftAnchorOffset>6</LeftAnchorOffset>
 		<TopAnchorOffset>22</TopAnchorOffset>
 		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>30</BottomAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -973,10 +1011,10 @@
 		<Columns>
 			<Header>Header_SDLoot</Header>
 			<Heading></Heading>
-			<Width>28</Width>
+			<Width>32</Width>
 			<DecalSize>
-				<CX>22</CX>
-				<CY>22</CY>
+				<CX>24</CX>
+				<CY>24</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
@@ -991,8 +1029,8 @@
 			<Width>42</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>22</CX>
-				<CY>22</CY>
+				<CX>26</CX>
+				<CY>26</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
@@ -1001,18 +1039,18 @@
 			<Width>44</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>22</CX>
-				<CY>22</CY>
+				<CX>26</CX>
+				<CY>26</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot</Header>
 			<Heading>Bot</Heading>
 			<Width>38</Width>
-			<Tooltip>Give it to one of your bots; an arrow on green means it is an upgrade for one. For a shared item: Greed</Tooltip>
+			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>22</CX>
-				<CY>22</CY>
+				<CX>26</CX>
+				<CY>26</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
@@ -1023,7 +1061,7 @@
 		<Columns>
 			<Header>Header_SDLoot</Header>
 			<Heading>Note</Heading>
-			<Width>122</Width>
+			<Width>118</Width>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
@@ -1054,10 +1092,10 @@
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>86</LeftAnchorOffset>
-		<TopAnchorOffset>25</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -1077,10 +1115,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>25</TopAnchorOffset>
-		<RightAnchorOffset>86</RightAnchorOffset>
-		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>88</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -1100,10 +1138,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>172</LeftAnchorOffset>
-		<TopAnchorOffset>25</TopAnchorOffset>
-		<RightAnchorOffset>92</RightAnchorOffset>
-		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<LeftAnchorOffset>176</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>96</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -1126,8 +1164,8 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>580</CX>
-			<CY>220</CY>
+			<CX>584</CX>
+			<CY>256</CY>
 		</Size>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
