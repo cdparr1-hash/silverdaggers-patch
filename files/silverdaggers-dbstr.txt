@@ -1,0 +1,502 @@
+9260^1^Answered Prayers^0
+9260^4^Your healing spells gain an additional 3, 6, and 9 percent chance to land as an exceptional heal.^0
+9261^1^Swift Mercy^0
+9261^4^This ability reduces the casting time of your direct healing spells by 5, 10, and 15 percent.^0
+9262^1^Predator's Precision^0
+9262^4^This ability raises your chance to score a critical hit with every weapon, bows included, by 10, 20, and 30 percent.^0
+9263^1^Dark Hunger^0
+9263^4^This ability increases the damage of your lifetap spells, and the health they return to you, by 10, 20, and 30 percent.^0
+9264^1^Wrath of the Wilds^0
+9264^4^This ability grants your damage spells an additional 3, 6, and 9 percent chance to score a critical hit.^0
+9265^1^Resonant Performance^0
+9265^4^This ability strengthens your songs, both sung and played on any instrument, by 1, 2, and 3 points of instrument skill modifier, and raises the limit on that modifier by the same amount.^0
+9266^1^Insistent Spirits^0
+9266^4^This ability makes your harmful spells, such as slows and poisons, harder to resist. Each rank increases the effect.^0
+9267^1^Lingering Decay^0
+9267^4^This ability increases the damage of your damage over time spells by 5, 10, and 15 percent.^0
+9268^1^Arcane Devastation^0
+9268^4^This ability grants your damage spells an additional 3, 6, and 9 percent chance to score a critical hit.^0
+9269^1^Elemental Fortitude^0
+9269^4^This ability increases the maximum health of your summoned pets by 5, 10, and 15 percent and makes them harder to hurt in melee. Resummon your pet after buying a rank.^0
+9270^1^Overwhelming Mind^0
+9270^4^This ability makes your harmful spells, such as mesmerizes, slows and Tashan, harder to resist. Each rank increases the effect.^0
+9271^1^Savage Bond^0
+9271^4^This ability grants your warder an additional 3, 6, and 9 percent chance to flurry, striking extra times.^0
+9272^1^Era Mastery^0
+9272^4^Raises the most your strength, stamina, agility, dexterity, wisdom, intelligence and charisma can reach. It grows by itself with every era you unlock, for you and your bots.^0
+9290^6^Dominates a monster for good: it stays yours until it dies, you let it go, or you leave.^0
+9291^6^Shatters the mind of one enemy.^0
+9292^6^A whole group of monsters falls into a deep dream. The first hits on each of them do not wake it.^0
+9293^6^Your whole group shares one dream: it soaks up damage and gives mana back.^0
+9294^6^A thin dream around the group soaks up a little damage.^0
+9295^6^Still half asleep: attacks slowly.^0
+9273^1^Mindbreaker^0
+9273^4^You are a Mindbreaker. Your charms are 10 percent less likely to break, and the other Mindbreaker abilities are open to you.^0
+9274^1^Shatter Mind^0
+9274^4^Strikes one enemy for 4500, 5500, and 6500 damage. Your own pet is never harmed.^0
+9274^2^Shatter^0
+9274^3^Mind^0
+9275^1^Cruel Master^0
+9275^4^Your pets, charmed ones too, land critical hits 10, 20, and 30 percent of the time and strike extra times 5, 10, and 15 percent of the time.^0
+9276^1^Long Leash^0
+9276^4^Your charms last 20, 40, and 60 percent longer and are 10, 20, and 30 percent less likely to break early.^0
+9277^1^Parting Shock^0
+9277^4^A charmed monster that breaks free is stunned for 3, 6, and 9 seconds.^0
+9278^1^Rending Thoughts^0
+9278^4^Your direct damage spells hit 5, 10, and 15 percent harder.^0
+9279^1^Puppet's Armor^0
+9279^4^Your pets, charmed ones too, take less damage from hits.^0
+9280^1^Splintered Thoughts^0
+9280^4^Shatter Mind is ready 30, 60, and 90 seconds sooner.^0
+9281^1^Dreamweaver^0
+9281^4^You are a Dreamweaver. You have 300 more mana, and the other Dreamweaver abilities are open to you.^0
+9282^1^Waking Dream^0
+9282^4^Puts a whole group of monsters up to level 75 to sleep. The first 1, 2, and 3 hits on each of them do not wake it.^0
+9282^2^Waking^0
+9282^3^Dream^0
+9283^1^Shared Dream^0
+9283^4^For one minute a dream shields everyone in your group from 1500, 2000, and 2500 damage and gives them 60, 80, and 100 mana every six seconds.^0
+9283^2^Shared^0
+9283^3^Dream^0
+9284^1^Deep Slumber^0
+9284^4^Your mesmerize spells last 10, 20, and 30 percent longer.^0
+9285^1^Dreamguard^0
+9285^4^Casting a mesmerize spell puts a shield on your group that soaks up 250, 400, and 600 damage each.^0
+9286^1^Soft Landing^0
+9286^4^A monster woken by a hit attacks 40, 50, and 60 percent slower for a few seconds.^0
+9287^1^Quiet Dreams^0
+9287^4^Your spells anger monsters 10, 20, and 30 percent less.^0
+9288^1^Lucid Mind^0
+9288^4^You have 400, 800, and 1200 more mana and gain 3, 6, and 9 more every six seconds.^0
+9289^1^Hastened Dreams^0
+9289^4^Waking Dream is ready 20, 40, and 60 seconds sooner, and Shared Dream 50, 100, and 150 seconds sooner.^0
+9296^1^Dire Charm^0
+9296^2^Dire^0
+9296^3^Charm^0
+9296^4^Charms a monster for good. The first rank works up to level 46. Mindbreakers go on to level 66, 68, and 70.^0
+9031^6^Heals you for 3000, 4000 and 5000 hit points at once and cuts the melee damage you take by 20, 25 and 30 percent for 18 seconds.^0
+9600^1^Last Stand^0
+9600^4^Heals you for 3000, 4000 and 5000 hit points at once and cuts the melee damage you take by 20, 25 and 30 percent for 18 seconds.^0
+9600^2^Last^0
+9600^3^Stand^0
+9032^6^Your group takes 20 percent less damage from spells for 2 minutes, until the banner has soaked up 2000, 3000 and 4000 damage for each of you.^0
+9601^1^Banner of Defiance^0
+9601^4^Your group takes 20 percent less damage from spells for 2 minutes, until the banner has soaked up 2000, 3000 and 4000 damage for each of you.^0
+9601^2^Banner of^0
+9601^3^Defiance^0
+9602^1^Mountain's Blood^0
+9602^4^You gain 25 hit points per rank, up to 250.^0
+9603^1^Bred for War^0
+9603^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9604^1^Plated Hide^0
+9604^4^You gain 6 armor class per rank, up to 60.^0
+9605^1^Unbowed^0
+9605^4^Your armor holds up better against heavy blows, 1 percent per rank, up to 10 percent.^0
+9606^1^Steady Guard^0
+9606^4^You parry 2 percent more often per rank, up to 20 percent.^0
+9607^1^Battle Footwork^0
+9607^4^You dodge 2 percent more often per rank, up to 20 percent.^0
+9608^1^Stubborn Flesh^0
+9608^4^Healing spells cast on you restore 1 percent more per rank, up to 10 percent.^0
+9609^1^Second Breath^0
+9609^4^You gain 60 endurance per rank, up to 600, and recover up to 5 more endurance each tick.^0
+9610^1^Iron Skull^0
+9610^4^You resist being stunned 2 percent more often per rank, up to 20 percent.^0
+9611^1^Spell-Scarred^0
+9611^4^You shrug off up to 5 percent of hostile spells outright and gain 2 magic resistance per rank.^0
+9612^1^Heavy Boots^0
+9612^4^Your kicks and bashes do 5 more damage per rank, up to 50.^0
+9613^1^Opening the Guard^0
+9613^4^Your attacks slip past dodges, parries, blocks and ripostes 1 percent more often per rank, up to 10 percent.^0
+9614^1^Veteran's Eye^0
+9614^4^You score critical hits 2 percent more often per rank, up to 20 percent.^0
+9033^6^For one minute, a killing blow has a good chance to heal your target instead. The higher the target's charisma, the better the chance. Ready again after 15, 13 and 11 minutes.^0
+9615^1^Stay of Execution^0
+9615^4^For one minute, a killing blow has a good chance to heal your target instead. The higher the target's charisma, the better the chance. Ready again after 15, 13 and 11 minutes.^0
+9615^2^Stay of^0
+9615^3^Execution^0
+9616^1^Answered Twice^0
+9616^4^Your heals and lasting heals become exceptional up to 5 percent more often.^0
+9617^1^Hammer of Faith^0
+9617^4^Your critical spells do 2 percent more damage per rank, up to 20 percent.^0
+9618^1^Vestments of War^0
+9618^4^You gain 6 armor class per rank, up to 60.^0
+9619^1^Unbroken Prayer^0
+9619^4^You keep casting through blows 2 percent more often per rank, and through a stun 1 percent more often.^0
+9620^1^Tireless Servant^0
+9620^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9034^6^For one minute your melee attacks heal you for 15, 20 and 25 percent of the damage they do.^0
+9621^1^Light's Reward^0
+9621^4^For one minute your melee attacks heal you for 15, 20 and 25 percent of the damage they do.^0
+9621^2^Light's^0
+9621^3^Reward^0
+9622^1^Shield of the Faithful^0
+9622^4^You block 2 percent more often per rank, up to 20 percent.^0
+9623^1^Oath-Bound Body^0
+9623^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9624^1^Merciful Hands^0
+9624^4^Your heals and lasting heals become exceptional up to 5 percent more often.^0
+9035^6^Arrows rain on your target and enemies next to it, up to 8 in all, for 1100, 1500 and 1900 damage each. It wakes anything that is mesmerized.^0
+9625^1^Storm of Arrows^0
+9625^4^Arrows rain on your target and enemies next to it, up to 8 in all, for 1100, 1500 and 1900 damage each. It wakes anything that is mesmerized.^0
+9625^2^Storm of^0
+9625^3^Arrows^0
+9626^1^Eye of the Hawk^0
+9626^4^Your arrows do 6 more damage per rank, up to 60.^0
+9627^1^Forest-Bred^0
+9627^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9036^6^Your group recovers 350, 500 and 650 hit points every 6 seconds for 24 seconds.^0
+9628^1^Healing Grove^0
+9628^4^Your group recovers 350, 500 and 650 hit points every 6 seconds for 24 seconds.^0
+9628^2^Healing^0
+9628^3^Grove^0
+9037^6^Lightning strikes for 1100, 1500 and 1900 damage, and keeps striking for 250, 350 and 450 every 6 seconds for 30 seconds.^0
+9629^1^Gathering Storm^0
+9629^4^Lightning strikes for 1100, 1500 and 1900 damage, and keeps striking for 250, 350 and 450 every 6 seconds for 30 seconds.^0
+9629^2^Gathering^0
+9629^3^Storm^0
+9630^1^Morning Dew^0
+9630^4^Your heals and lasting heals become exceptional up to 5 percent more often.^0
+9631^1^Wrath of Storms^0
+9631^4^Your critical spells do 2 percent more damage per rank, up to 20 percent.^0
+9632^1^Thorns Run Deep^0
+9632^4^Your lasting damage spells score critical hits up to 5 percent more often and up to 10 percent harder.^0
+9633^1^Bark and Bough^0
+9633^4^You gain 6 armor class per rank, up to 60.^0
+9634^1^Rooted Calm^0
+9634^4^You keep casting through blows 2 percent more often per rank, and through a stun 1 percent more often.^0
+9635^1^Heartwood^0
+9635^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9038^6^For 18 seconds 20, 25 and 30 percent of your attack rounds turn into a flurry, and you attack twice more often.^0
+9636^1^Storm of Fists^0
+9636^4^For 18 seconds 20, 25 and 30 percent of your attack rounds turn into a flurry, and you attack twice more often.^0
+9636^2^Storm of^0
+9636^3^Fists^0
+9039^6^Heals you for 2500, 3500 and 4500 hit points at once, and you dodge more often for 24 seconds.^0
+9637^1^Inner Peace^0
+9637^4^Heals you for 2500, 3500 and 4500 hit points at once, and you dodge more often for 24 seconds.^0
+9637^2^Inner^0
+9637^3^Peace^0
+9638^1^Body of Stone^0
+9638^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9639^1^Wind Through Reeds^0
+9639^4^You dodge 2 percent more often per rank, up to 20 percent.^0
+9640^1^Open Palm^0
+9640^4^You block 2 percent more often per rank, up to 20 percent.^0
+9641^1^Hardened Shins^0
+9641^4^Your flying kicks, round kicks, tiger claws and special punches do 6 more damage per rank, up to 60.^0
+9642^1^Perfect Strike^0
+9642^4^You score critical hits 2 percent more often per rank, up to 20 percent.^0
+9643^1^Bone Breaker^0
+9643^4^Your critical hits do 2 percent more damage per rank, up to 20 percent.^0
+9644^1^Flowing Fists^0
+9644^4^Up to 5 percent of your attack rounds turn into a flurry, and you gain 2 attack per rank.^0
+9645^1^Thousand Mornings^0
+9645^4^You gain 60 endurance per rank, up to 600, and recover up to 5 more endurance each tick.^0
+9646^1^Quiet Mind^0
+9646^4^You shrug off up to 5 percent of hostile spells outright and gain 2 magic resistance per rank.^0
+9647^1^Finding the Gap^0
+9647^4^Your attacks slip past dodges, parries, blocks and ripostes 1 percent more often per rank, up to 10 percent.^0
+9648^1^Leather Skin^0
+9648^4^You gain 6 armor class per rank, up to 60.^0
+9649^1^Even Breath^0
+9649^4^Healing spells cast on you restore 1 percent more per rank, up to 10 percent.^0
+9040^6^For 2 minutes, anyone who strikes your group takes 40, 60 and 80 damage, and the chord soaks up 10 percent of melee damage, up to 1000, 2000 and 3000 for each of you.^0
+9650^1^Discordant Guard^0
+9650^4^For 2 minutes, anyone who strikes your group takes 40, 60 and 80 damage, and the chord soaks up 10 percent of melee damage, up to 1000, 2000 and 3000 for each of you.^0
+9650^2^Discordant^0
+9650^3^Guard^0
+9651^1^Perfect Pitch^0
+9651^4^All your instruments and your voice grow stronger, up to half a point of song power.^0
+9652^1^Carrying Voice^0
+9652^4^Your group songs reach 3 percent farther per rank, up to 30 percent.^0
+9653^1^Traveler's Heart^0
+9653^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9654^1^Dancing Blade^0
+9654^4^Up to 5 percent of your attack rounds turn into a flurry, and you gain 2 attack per rank.^0
+9655^1^Rhythm of Battle^0
+9655^4^You score critical hits 2 percent more often per rank, up to 20 percent.^0
+9656^1^Light on Your Feet^0
+9656^4^You dodge 2 percent more often per rank, up to 20 percent.^0
+9657^1^Road-Worn Leathers^0
+9657^4^You gain 6 armor class per rank, up to 60.^0
+9041^6^A wound that bleeds for 150, 200 and 250 hit points every 6 seconds for 36 seconds. Healing on the target is 30, 40 and 50 percent weaker.^0
+9658^1^Deep Wound^0
+9658^4^A wound that bleeds for 150, 200 and 250 hit points every 6 seconds for 36 seconds. Healing on the target is 30, 40 and 50 percent weaker.^0
+9658^2^Deep^0
+9658^3^Wound^0
+9042^6^For 12 seconds you avoid 40, 55 and 70 percent more melee attacks.^0
+9659^1^Smoke Step^0
+9659^4^For 12 seconds you avoid 40, 55 and 70 percent more melee attacks.^0
+9659^2^Smoke^0
+9659^3^Step^0
+9660^1^Alley Blood^0
+9660^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9661^1^Loose Shoulders^0
+9661^4^You dodge 2 percent more often per rank, up to 20 percent.^0
+9662^1^Between the Ribs^0
+9662^4^Your backstabs do 12 more damage per rank, up to 120.^0
+9663^1^Cheap Shot^0
+9663^4^Your critical hits do 2 percent more damage per rank, up to 20 percent.^0
+9664^1^Keen Edge^0
+9664^4^You score critical hits 2 percent more often per rank, up to 20 percent.^0
+9665^1^Long Knives^0
+9665^4^You hit 1 percent more often per rank, up to 10 percent.^0
+9666^1^Quick Fingers^0
+9666^4^Up to 5 percent of your attack rounds turn into a flurry, and you gain 2 attack per rank.^0
+9667^1^Slip the Guard^0
+9667^4^Your attacks slip past dodges, parries, blocks and ripostes 1 percent more often per rank, up to 10 percent.^0
+9668^1^Poisoner's Patience^0
+9668^4^The magic in your weapons triggers 3 percent more often per rank, up to 30 percent.^0
+9669^1^Night Runner^0
+9669^4^You gain 60 endurance per rank, up to 600, and recover up to 5 more endurance each tick.^0
+9670^1^Hard to Pin Down^0
+9670^4^You shrug off up to 5 percent of hostile spells outright and gain 2 magic resistance per rank.^0
+9671^1^Padded Leathers^0
+9671^4^You gain 6 armor class per rank, up to 60.^0
+9043^6^For 2 minutes a spirit takes 25 percent of the melee damage meant for your target, up to 3000, 4000 and 5000 in all.^0
+9672^1^Spirit Ward^0
+9672^4^For 2 minutes a spirit takes 25 percent of the melee damage meant for your target, up to 3000, 4000 and 5000 in all.^0
+9672^2^Spirit^0
+9672^3^Ward^0
+9673^1^Voice of the Ancestors^0
+9673^4^Your heals and lasting heals become exceptional up to 5 percent more often.^0
+9044^6^A plague grips your target and enemies next to it, up to 6 in all, for 250, 350 and 450 damage every 6 seconds for 36 seconds. It wakes anything that is mesmerized.^0
+9674^1^Spreading Plague^0
+9674^4^A plague grips your target and enemies next to it, up to 6 in all, for 250, 350 and 450 damage every 6 seconds for 36 seconds. It wakes anything that is mesmerized.^0
+9674^2^Spreading^0
+9674^3^Plague^0
+9675^1^Slow Rot^0
+9675^4^Your lasting damage spells score critical hits up to 5 percent more often and up to 10 percent harder.^0
+9676^1^Grave-Cold Skin^0
+9676^4^All your resistances rise by 3 per rank, up to 30.^0
+9677^1^Stitched Together^0
+9677^4^Your pet gains 1 percent more hit points per rank and tougher skin.^0
+9678^1^Borrowed Years^0
+9678^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9679^1^Whispered Doom^0
+9679^4^Your critical spells do 2 percent more damage per rank, up to 20 percent.^0
+9045^6^A blast of cold for 2500, 3300 and 4100 damage. The target hits 10, 15 and 20 percent less often for 30 seconds.^0
+9680^1^Deep Freeze^0
+9680^4^A blast of cold for 2500, 3300 and 4100 damage. The target hits 10, 15 and 20 percent less often for 30 seconds.^0
+9680^2^Deep^0
+9680^3^Freeze^0
+9046^6^Fire strikes your target and leaps to enemies next to it, up to 8 in all, for 1300, 1800 and 2300 damage each. It wakes anything that is mesmerized.^0
+9681^1^Wildfire^0
+9681^4^Fire strikes your target and leaps to enemies next to it, up to 8 in all, for 1300, 1800 and 2300 damage each. It wakes anything that is mesmerized.^0
+9681^2^Wildfire^0
+9681^3^ ^0
+9682^1^Hidden Spark^0
+9682^4^Your damage spells score critical hits up to 5 percent more often, and you gain 2 fire resistance per rank.^0
+9683^1^White Heat^0
+9683^4^Your critical spells do 2 percent more damage per rank, up to 20 percent.^0
+9684^1^Deep Reservoir^0
+9684^4^You gain 40 mana per rank, up to 400.^0
+9685^1^Steady Tongue^0
+9685^4^You keep casting through blows 2 percent more often per rank, and through a stun 1 percent more often.^0
+9686^1^Scholar's Ward^0
+9686^4^You shrug off up to 5 percent of hostile spells outright and gain 2 magic resistance per rank.^0
+9687^1^Tempered Body^0
+9687^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9688^1^Insulated Robes^0
+9688^4^All your resistances rise by 3 per rank, up to 30.^0
+9689^1^Woven Cloth^0
+9689^4^You gain 6 armor class per rank, up to 60.^0
+9690^1^Sidestep^0
+9690^4^You dodge 2 percent more often per rank, up to 20 percent.^0
+9691^1^Hale Scholar^0
+9691^4^You gain 25 hit points per rank, up to 250.^0
+9692^1^Tended Wounds^0
+9692^4^Healing spells cast on you restore 1 percent more per rank, up to 10 percent.^0
+9047^6^Shields your pet for 2 minutes against 5000, 7500 and 10000 damage, and anyone who strikes it takes 40, 60 and 80 damage.^0
+9693^1^Elemental Aegis^0
+9693^4^Shields your pet for 2 minutes against 5000, 7500 and 10000 damage, and anyone who strikes it takes 40, 60 and 80 damage.^0
+9693^2^Elemental^0
+9693^3^Aegis^0
+9048^6^All four elements strike your target at once for 2500, 3300 and 4100 damage.^0
+9694^1^Elemental Burst^0
+9694^4^All four elements strike your target at once for 2500, 3300 and 4100 damage.^0
+9694^2^Elemental^0
+9694^3^Burst^0
+9695^1^Bound in Iron^0
+9695^4^Your pet gains 1 percent more hit points per rank and tougher skin.^0
+9696^1^Teach It to Fight^0
+9696^4^Your pet scores critical hits up to 10 percent more often and flurries up to 5 percent more often.^0
+9697^1^Smoke and Stone^0
+9697^4^Your pet avoids 1 percent more attacks per rank, up to 10 percent.^0
+9698^1^Searing Core^0
+9698^4^Your critical spells do 2 percent more damage per rank, up to 20 percent.^0
+9699^1^Forged Body^0
+9699^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9049^6^A rune on everyone in your group swallows the next 1000, 1500 and 2000 damage from spells. It lasts 2 minutes.^0
+9700^1^Spell-Eating Rune^0
+9700^4^A rune on everyone in your group swallows the next 1000, 1500 and 2000 damage from spells. It lasts 2 minutes.^0
+9700^2^Spell-Eating^0
+9700^3^Rune^0
+9701^1^Fractured Thoughts^0
+9701^4^Your lasting damage spells score critical hits up to 5 percent more often and up to 10 percent harder.^0
+9702^1^Silver Tongue^0
+9702^4^Creatures you charm break free 1 percent less often per rank, up to 10 percent.^0
+9703^1^Glass and Steel^0
+9703^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9704^1^Bright Focus^0
+9704^4^Your critical spells do 2 percent more damage per rank, up to 20 percent.^0
+9705^1^Clear Water^0
+9705^4^You gain 40 mana per rank, up to 400.^0
+9050^6^For 30 seconds your warder does 20, 30 and 40 percent more damage and flurries more often, and your own damage grows by 5, 10 and 15 percent.^0
+9706^1^Shared Fury^0
+9706^4^For 30 seconds your warder does 20, 30 and 40 percent more damage and flurries more often, and your own damage grows by 5, 10 and 15 percent.^0
+9706^2^Shared^0
+9706^3^Fury^0
+9707^1^Shared Scars^0
+9707^4^Your pet gains 1 percent more hit points per rank and tougher skin.^0
+9708^1^Pack Hunter^0
+9708^4^Your pet gains 6 attack per rank, up to 60.^0
+9709^1^Claw and Fang^0
+9709^4^Your critical hits do 2 percent more damage per rank, up to 20 percent.^0
+9710^1^Wild Heart^0
+9710^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9051^6^For 24 seconds your melee damage grows by 15, 20 and 25 percent, but it costs you 80, 100 and 120 hit points every 6 seconds.^0
+9711^1^Blood Frenzy^0
+9711^4^For 24 seconds your melee damage grows by 15, 20 and 25 percent, but it costs you 80, 100 and 120 hit points every 6 seconds.^0
+9711^2^Blood^0
+9711^3^Frenzy^0
+9052^6^Strikes up to 8 enemies around you for 800, 1100 and 1400 damage. It wakes anything that is mesmerized.^0
+9712^1^Whirling Axes^0
+9712^4^Strikes up to 8 enemies around you for 800, 1100 and 1400 damage. It wakes anything that is mesmerized.^0
+9712^2^Whirling^0
+9712^3^Axes^0
+9713^1^Too Angry to Die^0
+9713^4^Your maximum hit points grow by 0.2 percent per rank, up to 2 percent.^0
+9714^1^Thick Skull^0
+9714^4^You resist being stunned 2 percent more often per rank, up to 20 percent.^0
+9715^1^Splitting Blows^0
+9715^4^Your critical hits do 2 percent more damage per rank, up to 20 percent.^0
+9716^1^Red Mist^0
+9716^4^You score critical hits 2 percent more often per rank, up to 20 percent.^0
+9717^1^Frenzied Arms^0
+9717^4^Your frenzy does 8 more damage per rank, up to 80.^0
+9718^1^Wild Swings^0
+9718^4^You attack twice up to 5 percent more often and gain 3 attack per rank, up to 30.^0
+9719^1^Relentless^0
+9719^4^Up to 5 percent of your attack rounds turn into a flurry, and you gain 2 attack per rank.^0
+9720^1^Through the Shield^0
+9720^4^Your attacks slip past dodges, parries, blocks and ripostes 1 percent more often per rank, up to 10 percent.^0
+9721^1^Bottomless Lungs^0
+9721^4^You gain 60 endurance per rank, up to 600, and recover up to 5 more endurance each tick.^0
+9722^1^Scar Tissue^0
+9722^4^You gain 6 armor class per rank, up to 60.^0
+9723^1^Weight of the Axe^0
+9723^4^Your melee damage grows by up to 5 percent, and you gain 2 attack per rank.^0
+9724^1^Spit Out the Curse^0
+9724^4^You shrug off up to 5 percent of hostile spells outright and gain 2 magic resistance per rank.^0
+9725^1^Blood of the Pack^0
+9725^4^You gain 25 hit points per rank, up to 250.^0
+158^4^Your illusions are permanent. They never run out, cannot be dispelled, and stay through zoning, death and logging out. Only another illusion or clicking it off ends one.^0
+9053^6^A hard punch to the throat. It hurts, and it interrupts the spell your target is casting.^0
+9054^6^You straighten straps and hammer out dents. For one minute the armor of your whole group protects better.^0
+9055^6^A promise that is kept: 12 to 18 seconds after you cast it, your target is healed for 3400 hit points.^0
+9056^6^Strikes a monster for 900 damage and heals whoever it is fighting for 1900 hit points.^0
+9057^6^Strikes a monster for 500 damage and heals whoever it is fighting for 1300 hit points.^0
+9058^6^Heals everyone around the spot you choose for 900 hit points and washes away poison, disease and curses.^0
+9059^6^Four arrows, one after another, each of them aimed. You need a bow in your hands.^0
+9060^6^Burns your target for 600 damage and freezes it for 600 more. It is angered less than by other spells.^0
+9061^6^Two heavy blows with your weapon, right after each other.^0
+9062^6^A bite that tears 850 hit points from your target and gives 500 of them to everyone in your group.^0
+9063^6^Heals everyone in your group who is below two thirds of their health. The worse the wound, the stronger the heal: up to 2400 hit points.^0
+9064^6^Ice and fire together: 1150 damage from each.^0
+9065^6^Three quick strikes that open your target up. For 12 seconds it takes 5 percent more damage from every weapon.^0
+9066^6^Your target follows an echo of you and stands still for up to 18 seconds. Any blow brings it back.^0
+9067^6^Five rats come running and bite your target for 30 seconds.^0
+9068^6^While you sing, 3 in 10 damage spells of your group strike a second time for 400 damage, and weapons can strike with extra magic for 150.^0
+9069^6^You show everyone where to strike. For 30 seconds your target takes 10 percent more damage from every weapon.^0
+9070^6^A sudden strike from nowhere that can stun your target for 3 seconds.^0
+9071^6^Heals whoever your target is fighting for 2000 hit points and weakens the target: it hits less often and less hard for 30 seconds.^0
+9072^6^A poison that does 200 damage every 6 seconds for 48 seconds, and then bursts for 1100.^0
+9073^6^Three skeletons claw their way up and attack your target for 30 seconds.^0
+9074^6^A burning shadow: 200 damage every 6 seconds for 84 seconds, and all fire hurts your target 8 percent more.^0
+9075^6^Fire, ice and magic woven into one spell: 1700 damage from each.^0
+9076^6^You blink a short way forward.^0
+9077^6^Turns the strength of your target against it: for one minute every blow it lands burns it for 60 damage.^0
+9078^6^Lava bursts from the spot you choose and burns up to 5 enemies around it for 1100 damage.^0
+9079^6^A rune that swallows 2300 damage. When it breaks, it bursts: enemies next to you can be stunned for 3 seconds.^0
+9080^6^A drumbeat of every color at once: 1750 damage.^0
+9081^6^A freezing bite for 700 damage, and two wolves run with it and fight for 24 seconds.^0
+9082^6^For 30 minutes one friend hits 4 percent harder and gains 60 attack.^0
+9083^6^A mighty axe blow with one of three gifts: it stuns, it calms, or it leaves your target open to every weapon.^0
+9084^6^Three heavy blows in one breath.^0
+9085^6^Catch your breath between fights: you get back 250 endurance every 6 seconds for one minute. It cannot be started during a fight.^0
+9086^6^For 6, 12 and 18 seconds you parry every blow that comes from in front of you.^0
+9087^6^Calls a small light that stays where you stand for one minute. Every 6 seconds it heals everyone in your group who is near it for 300, 450 and 600 hit points.^0
+9088^6^For one minute, blows that land on you can heal you for 300, 450 and 600 hit points.^0
+9089^6^For 30 seconds your target takes 10, 12 and 14 percent more damage from spells.^0
+9090^6^Three shadows of you fight at your side for 20, 25 and 30 seconds.^0
+9091^6^Nothing can hurt your friend for 6, 12 and 18 seconds. Your friend cannot attack during that time, and monsters turn to someone else.^0
+9092^6^For one minute your weapons can strike with a strong poison for 300, 450 and 600 damage, up to 12 times.^0
+9093^6^An emergency heal for your whole group. The worse the wound, the stronger it is: up to 2500, 3500 and 4500 hit points.^0
+9094^6^A rot that eats at your target for 48 seconds and ends in a burst: 2160, 3060 and 3960 damage in all.^0
+9095^6^For 12, 18 and 24 seconds every damage spell you cast is cast twice.^0
+9096^6^For 2 minutes, a guardian of stone can jump in when you are hit, up to 3 times. It stays for 12, 18 and 24 seconds.^0
+9097^6^For one minute the damage spells of your group score critical hits 6, 9 and 12 percent more often.^0
+9098^6^Ice, poison and disease strike your target together, for 2400, 3150 and 3900 damage.^0
+9099^6^For 30 seconds the weapons of your whole group hit harder: 8, 12 and 16 more damage a blow, twice that with two-handed weapons.^0
+9730^1^Flash of Anger^0
+9730^4^For 6, 12 and 18 seconds you parry every blow that comes from in front of you.^0
+9730^2^Flash of^0
+9730^3^Anger^0
+9731^1^Issuance of Faith^0
+9731^4^Calls a small light that stays where you stand for one minute. Every 6 seconds it heals everyone in your group who is near it for 300, 450 and 600 hit points.^0
+9731^2^Issuance of^0
+9731^3^Faith^0
+9732^1^Preservation^0
+9732^4^For one minute, blows that land on you can heal you for 300, 450 and 600 hit points.^0
+9732^2^Preservation^0
+9732^3^ ^0
+9733^1^Consumed by the Hunt^0
+9733^4^When you land the killing blow, you score critical hits 20, 30 and 40 percent more often and hit more surely for 36 seconds.^0
+9734^1^Remorseless Demeanor^0
+9734^4^When you land the killing blow, you gain 400, 700 and 1000 hit points and 80, 120 and 160 mana.^0
+9735^1^Skin to Vines^0
+9735^4^For 30 seconds your target takes 10, 12 and 14 percent more damage from spells.^0
+9735^2^Skin to^0
+9735^3^Vines^0
+9736^1^Cloud of Fists^0
+9736^4^Three shadows of you fight at your side for 20, 25 and 30 seconds.^0
+9736^2^Cloud of^0
+9736^3^Fists^0
+9737^1^Fermata of Preservation^0
+9737^4^Nothing can hurt your friend for 6, 12 and 18 seconds. Your friend cannot attack during that time, and monsters turn to someone else.^0
+9737^2^Fermata of^0
+9737^3^Preservation^0
+9738^1^Toxic Blade^0
+9738^4^For one minute your weapons can strike with a strong poison for 300, 450 and 600 damage, up to 12 times.^0
+9738^2^Toxic^0
+9738^3^Blade^0
+9739^1^Ancestral Intervention^0
+9739^4^An emergency heal for your whole group. The worse the wound, the stronger it is: up to 2500, 3500 and 4500 hit points.^0
+9739^2^Ancestral^0
+9739^3^Intervention^0
+9740^1^Necrotizing Wounds^0
+9740^4^A rot that eats at your target for 48 seconds and ends in a burst: 2160, 3060 and 3960 damage in all.^0
+9740^2^Necrotizing^0
+9740^3^Wounds^0
+9741^1^Twincast Surge^0
+9741^4^For 12, 18 and 24 seconds every damage spell you cast is cast twice.^0
+9741^2^Twincast^0
+9741^3^Surge^0
+9742^1^Hulking Bodyguard^0
+9742^4^For 2 minutes, a guardian of stone can jump in when you are hit, up to 3 times. It stays for 12, 18 and 24 seconds.^0
+9742^2^Hulking^0
+9742^3^Bodyguard^0
+9743^1^Illusions of Grandeur^0
+9743^4^For one minute the damage spells of your group score critical hits 6, 9 and 12 percent more often.^0
+9743^2^Illusions of^0
+9743^3^Grandeur^0
+9744^1^Maelstrom^0
+9744^4^Ice, poison and disease strike your target together, for 2400, 3150 and 3900 damage.^0
+9744^2^Maelstrom^0
+9744^3^ ^0
+9745^1^Shared Bloodlust^0
+9745^4^For 30 seconds the weapons of your whole group hit harder: 8, 12 and 16 more damage a blow, twice that with two-handed weapons.^0
+9745^2^Shared^0
+9745^3^Bloodlust^0
