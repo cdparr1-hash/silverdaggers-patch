@@ -171,6 +171,25 @@
 			<Duration>1000</Duration>
 		</Frames>
 	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicEmpty_1">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot11.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
 	<Ui2DAnimation item="SDL_BtnNormal_1">
 		<Cycle>true</Cycle>
 		<Frames>
@@ -1219,6 +1238,126 @@
 		<Pieces>SDL_Rules_1</Pieces>
 		<Pieces>SDL_LeaveAll_1</Pieces>
 	</Screen>
+	<Listbox item="SDA_List_1">
+		<ScreenID>SDA_List</ScreenID>
+		<DrawTemplate>WDT_SDLootList_1</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Columns>
+			<Header>Header_SDLoot_1</Header>
+			<Heading>On</Heading>
+			<Width>38</Width>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_1</Header>
+			<Heading>Ability</Heading>
+			<Width>136</Width>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_1</Header>
+			<Heading>Used when</Heading>
+			<Width>216</Width>
+		</Columns>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+	</Listbox>
+	<Label item="SDA_Status_1">
+		<ScreenID>SDA_Status</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+	<Button item="SDA_AllOff_1">
+		<ScreenID>SDA_AllOff</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Stop using any of them by themselves</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>All Off</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_1</Template>
+	</Button>
+	<StaticAnimation item="SDA_Emblem_1">
+		<ScreenID>SDA_Emblem</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>33</TopAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Animation>SDL_Crossed_1</Animation>
+	</StaticAnimation>
+	<Screen item="SDAutoWnd_1">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>240</X>
+			<Y>160</Y>
+		</Location>
+		<Size>
+			<CX>454</CX>
+			<CY>290</CY>
+		</Size>
+		<MinHSize>420</MinHSize>
+		<MinVSize>216</MinVSize>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<Text>Auto Abilities</Text>
+		<DrawTemplate>WDT_SDLoot_1</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>SDA_List_1</Pieces>
+		<Pieces>SDA_Status_1</Pieces>
+		<Pieces>SDA_Emblem_1</Pieces>
+		<Pieces>SDA_AllOff_1</Pieces>
+	</Screen>
 	<TextureInfo item="sd_loot21.tga">
 		<Size>
 			<CX>256</CX>
@@ -1377,6 +1516,25 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicEmpty_2">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot21.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>140</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -2437,6 +2595,126 @@
 		<Pieces>SDL_Rules_2</Pieces>
 		<Pieces>SDL_LeaveAll_2</Pieces>
 	</Screen>
+	<Listbox item="SDA_List_2">
+		<ScreenID>SDA_List</ScreenID>
+		<DrawTemplate>WDT_SDLootList_2</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Columns>
+			<Header>Header_SDLoot_2</Header>
+			<Heading>On</Heading>
+			<Width>38</Width>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_2</Header>
+			<Heading>Ability</Heading>
+			<Width>136</Width>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_2</Header>
+			<Heading>Used when</Heading>
+			<Width>216</Width>
+		</Columns>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+	</Listbox>
+	<Label item="SDA_Status_2">
+		<ScreenID>SDA_Status</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+	<Button item="SDA_AllOff_2">
+		<ScreenID>SDA_AllOff</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Stop using any of them by themselves</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>All Off</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_2</Template>
+	</Button>
+	<StaticAnimation item="SDA_Emblem_2">
+		<ScreenID>SDA_Emblem</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>33</TopAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Animation>SDL_Crossed_2</Animation>
+	</StaticAnimation>
+	<Screen item="SDAutoWnd_2">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>240</X>
+			<Y>160</Y>
+		</Location>
+		<Size>
+			<CX>454</CX>
+			<CY>290</CY>
+		</Size>
+		<MinHSize>420</MinHSize>
+		<MinVSize>216</MinVSize>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<Text>Auto Abilities</Text>
+		<DrawTemplate>WDT_SDLoot_2</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>SDA_List_2</Pieces>
+		<Pieces>SDA_Status_2</Pieces>
+		<Pieces>SDA_Emblem_2</Pieces>
+		<Pieces>SDA_AllOff_2</Pieces>
+	</Screen>
 	<TextureInfo item="sd_loot31.tga">
 		<Size>
 			<CX>256</CX>
@@ -2595,6 +2873,25 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicEmpty_3">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot31.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>140</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -3655,6 +3952,126 @@
 		<Pieces>SDL_Rules_3</Pieces>
 		<Pieces>SDL_LeaveAll_3</Pieces>
 	</Screen>
+	<Listbox item="SDA_List_3">
+		<ScreenID>SDA_List</ScreenID>
+		<DrawTemplate>WDT_SDLootList_3</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Columns>
+			<Header>Header_SDLoot_3</Header>
+			<Heading>On</Heading>
+			<Width>38</Width>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_3</Header>
+			<Heading>Ability</Heading>
+			<Width>136</Width>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_3</Header>
+			<Heading>Used when</Heading>
+			<Width>216</Width>
+		</Columns>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+	</Listbox>
+	<Label item="SDA_Status_3">
+		<ScreenID>SDA_Status</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+	<Button item="SDA_AllOff_3">
+		<ScreenID>SDA_AllOff</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Stop using any of them by themselves</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>All Off</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_3</Template>
+	</Button>
+	<StaticAnimation item="SDA_Emblem_3">
+		<ScreenID>SDA_Emblem</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>33</TopAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Animation>SDL_Crossed_3</Animation>
+	</StaticAnimation>
+	<Screen item="SDAutoWnd_3">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>240</X>
+			<Y>160</Y>
+		</Location>
+		<Size>
+			<CX>454</CX>
+			<CY>290</CY>
+		</Size>
+		<MinHSize>420</MinHSize>
+		<MinVSize>216</MinVSize>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<Text>Auto Abilities</Text>
+		<DrawTemplate>WDT_SDLoot_3</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>SDA_List_3</Pieces>
+		<Pieces>SDA_Status_3</Pieces>
+		<Pieces>SDA_Emblem_3</Pieces>
+		<Pieces>SDA_AllOff_3</Pieces>
+	</Screen>
 	<TextureInfo item="sd_loot41.tga">
 		<Size>
 			<CX>256</CX>
@@ -3813,6 +4230,25 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicEmpty_4">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot41.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>140</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -4873,6 +5309,126 @@
 		<Pieces>SDL_Rules_4</Pieces>
 		<Pieces>SDL_LeaveAll_4</Pieces>
 	</Screen>
+	<Listbox item="SDA_List_4">
+		<ScreenID>SDA_List</ScreenID>
+		<DrawTemplate>WDT_SDLootList_4</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Columns>
+			<Header>Header_SDLoot_4</Header>
+			<Heading>On</Heading>
+			<Width>38</Width>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_4</Header>
+			<Heading>Ability</Heading>
+			<Width>136</Width>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_4</Header>
+			<Heading>Used when</Heading>
+			<Width>216</Width>
+		</Columns>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+	</Listbox>
+	<Label item="SDA_Status_4">
+		<ScreenID>SDA_Status</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+	<Button item="SDA_AllOff_4">
+		<ScreenID>SDA_AllOff</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Stop using any of them by themselves</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>All Off</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_4</Template>
+	</Button>
+	<StaticAnimation item="SDA_Emblem_4">
+		<ScreenID>SDA_Emblem</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>33</TopAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Animation>SDL_Crossed_4</Animation>
+	</StaticAnimation>
+	<Screen item="SDAutoWnd_4">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>240</X>
+			<Y>160</Y>
+		</Location>
+		<Size>
+			<CX>454</CX>
+			<CY>290</CY>
+		</Size>
+		<MinHSize>420</MinHSize>
+		<MinVSize>216</MinVSize>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<Text>Auto Abilities</Text>
+		<DrawTemplate>WDT_SDLoot_4</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>SDA_List_4</Pieces>
+		<Pieces>SDA_Status_4</Pieces>
+		<Pieces>SDA_Emblem_4</Pieces>
+		<Pieces>SDA_AllOff_4</Pieces>
+	</Screen>
 	<TextureInfo item="sd_loot51.tga">
 		<Size>
 			<CX>256</CX>
@@ -5031,6 +5587,25 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicEmpty_5">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot51.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>140</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -6091,6 +6666,126 @@
 		<Pieces>SDL_Rules_5</Pieces>
 		<Pieces>SDL_LeaveAll_5</Pieces>
 	</Screen>
+	<Listbox item="SDA_List_5">
+		<ScreenID>SDA_List</ScreenID>
+		<DrawTemplate>WDT_SDLootList_5</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Columns>
+			<Header>Header_SDLoot_5</Header>
+			<Heading>On</Heading>
+			<Width>38</Width>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_5</Header>
+			<Heading>Ability</Heading>
+			<Width>136</Width>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_5</Header>
+			<Heading>Used when</Heading>
+			<Width>216</Width>
+		</Columns>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+	</Listbox>
+	<Label item="SDA_Status_5">
+		<ScreenID>SDA_Status</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+	<Button item="SDA_AllOff_5">
+		<ScreenID>SDA_AllOff</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Stop using any of them by themselves</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>All Off</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_5</Template>
+	</Button>
+	<StaticAnimation item="SDA_Emblem_5">
+		<ScreenID>SDA_Emblem</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>33</TopAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Animation>SDL_Crossed_5</Animation>
+	</StaticAnimation>
+	<Screen item="SDAutoWnd_5">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>240</X>
+			<Y>160</Y>
+		</Location>
+		<Size>
+			<CX>454</CX>
+			<CY>290</CY>
+		</Size>
+		<MinHSize>420</MinHSize>
+		<MinVSize>216</MinVSize>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<Text>Auto Abilities</Text>
+		<DrawTemplate>WDT_SDLoot_5</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>SDA_List_5</Pieces>
+		<Pieces>SDA_Status_5</Pieces>
+		<Pieces>SDA_Emblem_5</Pieces>
+		<Pieces>SDA_AllOff_5</Pieces>
+	</Screen>
 	<TextureInfo item="sd_loot61.tga">
 		<Size>
 			<CX>256</CX>
@@ -6249,6 +6944,25 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicEmpty_6">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot61.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>140</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -7309,6 +8023,126 @@
 		<Pieces>SDL_Rules_6</Pieces>
 		<Pieces>SDL_LeaveAll_6</Pieces>
 	</Screen>
+	<Listbox item="SDA_List_6">
+		<ScreenID>SDA_List</ScreenID>
+		<DrawTemplate>WDT_SDLootList_6</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Columns>
+			<Header>Header_SDLoot_6</Header>
+			<Heading>On</Heading>
+			<Width>38</Width>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_6</Header>
+			<Heading>Ability</Heading>
+			<Width>136</Width>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_6</Header>
+			<Heading>Used when</Heading>
+			<Width>216</Width>
+		</Columns>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+	</Listbox>
+	<Label item="SDA_Status_6">
+		<ScreenID>SDA_Status</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+	<Button item="SDA_AllOff_6">
+		<ScreenID>SDA_AllOff</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Stop using any of them by themselves</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>All Off</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_6</Template>
+	</Button>
+	<StaticAnimation item="SDA_Emblem_6">
+		<ScreenID>SDA_Emblem</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>33</TopAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Animation>SDL_Crossed_6</Animation>
+	</StaticAnimation>
+	<Screen item="SDAutoWnd_6">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>240</X>
+			<Y>160</Y>
+		</Location>
+		<Size>
+			<CX>454</CX>
+			<CY>290</CY>
+		</Size>
+		<MinHSize>420</MinHSize>
+		<MinVSize>216</MinVSize>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<Text>Auto Abilities</Text>
+		<DrawTemplate>WDT_SDLoot_6</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>SDA_List_6</Pieces>
+		<Pieces>SDA_Status_6</Pieces>
+		<Pieces>SDA_Emblem_6</Pieces>
+		<Pieces>SDA_AllOff_6</Pieces>
+	</Screen>
 	<TextureInfo item="sd_loot71.tga">
 		<Size>
 			<CX>256</CX>
@@ -7467,6 +8301,25 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicEmpty_7">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot71.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>140</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -8527,6 +9380,126 @@
 		<Pieces>SDL_Rules_7</Pieces>
 		<Pieces>SDL_LeaveAll_7</Pieces>
 	</Screen>
+	<Listbox item="SDA_List_7">
+		<ScreenID>SDA_List</ScreenID>
+		<DrawTemplate>WDT_SDLootList_7</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Columns>
+			<Header>Header_SDLoot_7</Header>
+			<Heading>On</Heading>
+			<Width>38</Width>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_7</Header>
+			<Heading>Ability</Heading>
+			<Width>136</Width>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_7</Header>
+			<Heading>Used when</Heading>
+			<Width>216</Width>
+		</Columns>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+	</Listbox>
+	<Label item="SDA_Status_7">
+		<ScreenID>SDA_Status</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+	<Button item="SDA_AllOff_7">
+		<ScreenID>SDA_AllOff</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Stop using any of them by themselves</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>All Off</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_7</Template>
+	</Button>
+	<StaticAnimation item="SDA_Emblem_7">
+		<ScreenID>SDA_Emblem</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>33</TopAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Animation>SDL_Crossed_7</Animation>
+	</StaticAnimation>
+	<Screen item="SDAutoWnd_7">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>240</X>
+			<Y>160</Y>
+		</Location>
+		<Size>
+			<CX>454</CX>
+			<CY>290</CY>
+		</Size>
+		<MinHSize>420</MinHSize>
+		<MinVSize>216</MinVSize>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<Text>Auto Abilities</Text>
+		<DrawTemplate>WDT_SDLoot_7</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>SDA_List_7</Pieces>
+		<Pieces>SDA_Status_7</Pieces>
+		<Pieces>SDA_Emblem_7</Pieces>
+		<Pieces>SDA_AllOff_7</Pieces>
+	</Screen>
 	<TextureInfo item="sd_loot81.tga">
 		<Size>
 			<CX>256</CX>
@@ -8685,6 +9658,25 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicEmpty_8">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot81.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>140</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -9744,5 +10736,125 @@
 		<Pieces>SDL_All_8</Pieces>
 		<Pieces>SDL_Rules_8</Pieces>
 		<Pieces>SDL_LeaveAll_8</Pieces>
+	</Screen>
+	<Listbox item="SDA_List_8">
+		<ScreenID>SDA_List</ScreenID>
+		<DrawTemplate>WDT_SDLootList_8</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Columns>
+			<Header>Header_SDLoot_8</Header>
+			<Heading>On</Heading>
+			<Width>38</Width>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_8</Header>
+			<Heading>Ability</Heading>
+			<Width>136</Width>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_8</Header>
+			<Heading>Used when</Heading>
+			<Width>216</Width>
+		</Columns>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+	</Listbox>
+	<Label item="SDA_Status_8">
+		<ScreenID>SDA_Status</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>8</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+	<Button item="SDA_AllOff_8">
+		<ScreenID>SDA_AllOff</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>88</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>8</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Stop using any of them by themselves</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>All Off</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_8</Template>
+	</Button>
+	<StaticAnimation item="SDA_Emblem_8">
+		<ScreenID>SDA_Emblem</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>33</TopAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Animation>SDL_Crossed_8</Animation>
+	</StaticAnimation>
+	<Screen item="SDAutoWnd_8">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>240</X>
+			<Y>160</Y>
+		</Location>
+		<Size>
+			<CX>454</CX>
+			<CY>290</CY>
+		</Size>
+		<MinHSize>420</MinHSize>
+		<MinVSize>216</MinVSize>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<Text>Auto Abilities</Text>
+		<DrawTemplate>WDT_SDLoot_8</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>SDA_List_8</Pieces>
+		<Pieces>SDA_Status_8</Pieces>
+		<Pieces>SDA_Emblem_8</Pieces>
+		<Pieces>SDA_AllOff_8</Pieces>
 	</Screen>
 </XML>
