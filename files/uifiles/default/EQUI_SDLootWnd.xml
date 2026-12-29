@@ -238,7 +238,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -257,7 +257,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -276,7 +276,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -295,7 +295,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -371,7 +371,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -409,7 +409,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -428,7 +428,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -466,7 +466,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -1076,10 +1076,10 @@
 		<ScreenID>SDL_List</ScreenID>
 		<DrawTemplate>WDT_SDLootList_1</DrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>22</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -1087,111 +1087,90 @@
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
 			<Heading></Heading>
-			<Width>32</Width>
+			<Width>24</Width>
 			<DecalSize>
-				<CX>24</CX>
-				<CY>24</CY>
+				<CX>18</CX>
+				<CY>18</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
 			<Heading>Item</Heading>
-			<Width>168</Width>
+			<Width>160</Width>
 			<Tooltip>Click for stats; hold the right mouse button for a quick look</Tooltip>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
 			<Heading>Loot</Heading>
-			<Width>42</Width>
+			<Width>34</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
 			<Heading>Leave</Heading>
-			<Width>44</Width>
+			<Width>40</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
 			<Heading>Bot</Heading>
-			<Width>38</Width>
+			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
 			<Heading>Always</Heading>
-			<Width>50</Width>
+			<Width>44</Width>
 			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
 			<Heading>Never</Heading>
-			<Width>46</Width>
+			<Width>40</Width>
 			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_1</Header>
+			<Heading>Note</Heading>
+			<Width>104</Width>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
-		</Columns>
-		<Columns>
-			<Header>Header_SDLoot_1</Header>
-			<Heading>Note</Heading>
-			<Width>106</Width>
+			<Tooltip>Make the window wider to see it</Tooltip>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
 	</Listbox>
-	<Label item="SDL_Status_1">
-		<ScreenID>SDL_Status</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>20</BottomAnchorOffset>
-		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Text></Text>
-		<TextColor>
-			<R>255</R>
-			<G>255</G>
-			<B>255</B>
-		</TextColor>
-		<NoWrap>true</NoWrap>
-		<AlignCenter>false</AlignCenter>
-		<AlignRight>false</AlignRight>
-	</Label>
 	<Button item="SDL_All_1">
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>86</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -1211,10 +1190,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>88</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -1234,10 +1213,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>176</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>96</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>170</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>90</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -1257,10 +1236,10 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>50</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>130</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -1276,20 +1255,6 @@
 		</TextColor>
 		<Template>BDT_SDLoot_1</Template>
 	</Button>
-	<StaticAnimation item="SDL_Emblem_1">
-		<ScreenID>SDL_Emblem</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>4</LeftAnchorOffset>
-		<TopAnchorOffset>33</TopAnchorOffset>
-		<RightAnchorOffset>44</RightAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Animation>SDL_Crossed_1</Animation>
-	</StaticAnimation>
 	<Screen item="SDLootWnd_1">
 		<RelativePosition>false</RelativePosition>
 		<Location>
@@ -1297,11 +1262,11 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>702</CX>
-			<CY>256</CY>
+			<CX>530</CX>
+			<CY>180</CY>
 		</Size>
-		<MinHSize>518</MinHSize>
-		<MinVSize>216</MinVSize>
+		<MinHSize>416</MinHSize>
+		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
@@ -1313,8 +1278,6 @@
 		<Style_Border>true</Style_Border>
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>SDL_List_1</Pieces>
-		<Pieces>SDL_Status_1</Pieces>
-		<Pieces>SDL_Emblem_1</Pieces>
 		<Pieces>SDL_All_1</Pieces>
 		<Pieces>SDL_Rules_1</Pieces>
 		<Pieces>SDL_LeaveAll_1</Pieces>
@@ -1381,9 +1344,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
+		<TopAnchorOffset>27</TopAnchorOffset>
 		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<BottomAnchorOffset>9</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -1677,7 +1640,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -1696,7 +1659,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -1715,7 +1678,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -1734,7 +1697,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -1810,7 +1773,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -1848,7 +1811,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -1867,7 +1830,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -1905,7 +1868,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -2515,10 +2478,10 @@
 		<ScreenID>SDL_List</ScreenID>
 		<DrawTemplate>WDT_SDLootList_2</DrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>22</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -2526,111 +2489,90 @@
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
 			<Heading></Heading>
-			<Width>32</Width>
+			<Width>24</Width>
 			<DecalSize>
-				<CX>24</CX>
-				<CY>24</CY>
+				<CX>18</CX>
+				<CY>18</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
 			<Heading>Item</Heading>
-			<Width>168</Width>
+			<Width>160</Width>
 			<Tooltip>Click for stats; hold the right mouse button for a quick look</Tooltip>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
 			<Heading>Loot</Heading>
-			<Width>42</Width>
+			<Width>34</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
 			<Heading>Leave</Heading>
-			<Width>44</Width>
+			<Width>40</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
 			<Heading>Bot</Heading>
-			<Width>38</Width>
+			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
 			<Heading>Always</Heading>
-			<Width>50</Width>
+			<Width>44</Width>
 			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
 			<Heading>Never</Heading>
-			<Width>46</Width>
+			<Width>40</Width>
 			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_2</Header>
+			<Heading>Note</Heading>
+			<Width>104</Width>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
-		</Columns>
-		<Columns>
-			<Header>Header_SDLoot_2</Header>
-			<Heading>Note</Heading>
-			<Width>106</Width>
+			<Tooltip>Make the window wider to see it</Tooltip>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
 	</Listbox>
-	<Label item="SDL_Status_2">
-		<ScreenID>SDL_Status</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>20</BottomAnchorOffset>
-		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Text></Text>
-		<TextColor>
-			<R>255</R>
-			<G>255</G>
-			<B>255</B>
-		</TextColor>
-		<NoWrap>true</NoWrap>
-		<AlignCenter>false</AlignCenter>
-		<AlignRight>false</AlignRight>
-	</Label>
 	<Button item="SDL_All_2">
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>86</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -2650,10 +2592,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>88</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -2673,10 +2615,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>176</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>96</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>170</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>90</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -2696,10 +2638,10 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>50</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>130</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -2715,20 +2657,6 @@
 		</TextColor>
 		<Template>BDT_SDLoot_2</Template>
 	</Button>
-	<StaticAnimation item="SDL_Emblem_2">
-		<ScreenID>SDL_Emblem</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>4</LeftAnchorOffset>
-		<TopAnchorOffset>33</TopAnchorOffset>
-		<RightAnchorOffset>44</RightAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Animation>SDL_Crossed_2</Animation>
-	</StaticAnimation>
 	<Screen item="SDLootWnd_2">
 		<RelativePosition>false</RelativePosition>
 		<Location>
@@ -2736,11 +2664,11 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>702</CX>
-			<CY>256</CY>
+			<CX>530</CX>
+			<CY>180</CY>
 		</Size>
-		<MinHSize>518</MinHSize>
-		<MinVSize>216</MinVSize>
+		<MinHSize>416</MinHSize>
+		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
@@ -2752,8 +2680,6 @@
 		<Style_Border>true</Style_Border>
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>SDL_List_2</Pieces>
-		<Pieces>SDL_Status_2</Pieces>
-		<Pieces>SDL_Emblem_2</Pieces>
 		<Pieces>SDL_All_2</Pieces>
 		<Pieces>SDL_Rules_2</Pieces>
 		<Pieces>SDL_LeaveAll_2</Pieces>
@@ -2820,9 +2746,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
+		<TopAnchorOffset>27</TopAnchorOffset>
 		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<BottomAnchorOffset>9</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -3116,7 +3042,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -3135,7 +3061,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -3154,7 +3080,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -3173,7 +3099,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -3249,7 +3175,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -3287,7 +3213,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -3306,7 +3232,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -3344,7 +3270,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -3954,10 +3880,10 @@
 		<ScreenID>SDL_List</ScreenID>
 		<DrawTemplate>WDT_SDLootList_3</DrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>22</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -3965,111 +3891,90 @@
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
 			<Heading></Heading>
-			<Width>32</Width>
+			<Width>24</Width>
 			<DecalSize>
-				<CX>24</CX>
-				<CY>24</CY>
+				<CX>18</CX>
+				<CY>18</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
 			<Heading>Item</Heading>
-			<Width>168</Width>
+			<Width>160</Width>
 			<Tooltip>Click for stats; hold the right mouse button for a quick look</Tooltip>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
 			<Heading>Loot</Heading>
-			<Width>42</Width>
+			<Width>34</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
 			<Heading>Leave</Heading>
-			<Width>44</Width>
+			<Width>40</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
 			<Heading>Bot</Heading>
-			<Width>38</Width>
+			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
 			<Heading>Always</Heading>
-			<Width>50</Width>
+			<Width>44</Width>
 			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
 			<Heading>Never</Heading>
-			<Width>46</Width>
+			<Width>40</Width>
 			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_3</Header>
+			<Heading>Note</Heading>
+			<Width>104</Width>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
-		</Columns>
-		<Columns>
-			<Header>Header_SDLoot_3</Header>
-			<Heading>Note</Heading>
-			<Width>106</Width>
+			<Tooltip>Make the window wider to see it</Tooltip>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
 	</Listbox>
-	<Label item="SDL_Status_3">
-		<ScreenID>SDL_Status</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>20</BottomAnchorOffset>
-		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Text></Text>
-		<TextColor>
-			<R>255</R>
-			<G>255</G>
-			<B>255</B>
-		</TextColor>
-		<NoWrap>true</NoWrap>
-		<AlignCenter>false</AlignCenter>
-		<AlignRight>false</AlignRight>
-	</Label>
 	<Button item="SDL_All_3">
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>86</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -4089,10 +3994,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>88</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -4112,10 +4017,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>176</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>96</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>170</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>90</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -4135,10 +4040,10 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>50</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>130</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -4154,20 +4059,6 @@
 		</TextColor>
 		<Template>BDT_SDLoot_3</Template>
 	</Button>
-	<StaticAnimation item="SDL_Emblem_3">
-		<ScreenID>SDL_Emblem</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>4</LeftAnchorOffset>
-		<TopAnchorOffset>33</TopAnchorOffset>
-		<RightAnchorOffset>44</RightAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Animation>SDL_Crossed_3</Animation>
-	</StaticAnimation>
 	<Screen item="SDLootWnd_3">
 		<RelativePosition>false</RelativePosition>
 		<Location>
@@ -4175,11 +4066,11 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>702</CX>
-			<CY>256</CY>
+			<CX>530</CX>
+			<CY>180</CY>
 		</Size>
-		<MinHSize>518</MinHSize>
-		<MinVSize>216</MinVSize>
+		<MinHSize>416</MinHSize>
+		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
@@ -4191,8 +4082,6 @@
 		<Style_Border>true</Style_Border>
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>SDL_List_3</Pieces>
-		<Pieces>SDL_Status_3</Pieces>
-		<Pieces>SDL_Emblem_3</Pieces>
 		<Pieces>SDL_All_3</Pieces>
 		<Pieces>SDL_Rules_3</Pieces>
 		<Pieces>SDL_LeaveAll_3</Pieces>
@@ -4259,9 +4148,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
+		<TopAnchorOffset>27</TopAnchorOffset>
 		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<BottomAnchorOffset>9</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -4555,7 +4444,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -4574,7 +4463,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -4593,7 +4482,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -4612,7 +4501,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -4688,7 +4577,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -4726,7 +4615,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -4745,7 +4634,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -4783,7 +4672,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -5393,10 +5282,10 @@
 		<ScreenID>SDL_List</ScreenID>
 		<DrawTemplate>WDT_SDLootList_4</DrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>22</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -5404,111 +5293,90 @@
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
 			<Heading></Heading>
-			<Width>32</Width>
+			<Width>24</Width>
 			<DecalSize>
-				<CX>24</CX>
-				<CY>24</CY>
+				<CX>18</CX>
+				<CY>18</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
 			<Heading>Item</Heading>
-			<Width>168</Width>
+			<Width>160</Width>
 			<Tooltip>Click for stats; hold the right mouse button for a quick look</Tooltip>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
 			<Heading>Loot</Heading>
-			<Width>42</Width>
+			<Width>34</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
 			<Heading>Leave</Heading>
-			<Width>44</Width>
+			<Width>40</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
 			<Heading>Bot</Heading>
-			<Width>38</Width>
+			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
 			<Heading>Always</Heading>
-			<Width>50</Width>
+			<Width>44</Width>
 			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
 			<Heading>Never</Heading>
-			<Width>46</Width>
+			<Width>40</Width>
 			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_4</Header>
+			<Heading>Note</Heading>
+			<Width>104</Width>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
-		</Columns>
-		<Columns>
-			<Header>Header_SDLoot_4</Header>
-			<Heading>Note</Heading>
-			<Width>106</Width>
+			<Tooltip>Make the window wider to see it</Tooltip>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
 	</Listbox>
-	<Label item="SDL_Status_4">
-		<ScreenID>SDL_Status</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>20</BottomAnchorOffset>
-		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Text></Text>
-		<TextColor>
-			<R>255</R>
-			<G>255</G>
-			<B>255</B>
-		</TextColor>
-		<NoWrap>true</NoWrap>
-		<AlignCenter>false</AlignCenter>
-		<AlignRight>false</AlignRight>
-	</Label>
 	<Button item="SDL_All_4">
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>86</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -5528,10 +5396,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>88</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -5551,10 +5419,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>176</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>96</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>170</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>90</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -5574,10 +5442,10 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>50</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>130</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -5593,20 +5461,6 @@
 		</TextColor>
 		<Template>BDT_SDLoot_4</Template>
 	</Button>
-	<StaticAnimation item="SDL_Emblem_4">
-		<ScreenID>SDL_Emblem</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>4</LeftAnchorOffset>
-		<TopAnchorOffset>33</TopAnchorOffset>
-		<RightAnchorOffset>44</RightAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Animation>SDL_Crossed_4</Animation>
-	</StaticAnimation>
 	<Screen item="SDLootWnd_4">
 		<RelativePosition>false</RelativePosition>
 		<Location>
@@ -5614,11 +5468,11 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>702</CX>
-			<CY>256</CY>
+			<CX>530</CX>
+			<CY>180</CY>
 		</Size>
-		<MinHSize>518</MinHSize>
-		<MinVSize>216</MinVSize>
+		<MinHSize>416</MinHSize>
+		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
@@ -5630,8 +5484,6 @@
 		<Style_Border>true</Style_Border>
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>SDL_List_4</Pieces>
-		<Pieces>SDL_Status_4</Pieces>
-		<Pieces>SDL_Emblem_4</Pieces>
 		<Pieces>SDL_All_4</Pieces>
 		<Pieces>SDL_Rules_4</Pieces>
 		<Pieces>SDL_LeaveAll_4</Pieces>
@@ -5698,9 +5550,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
+		<TopAnchorOffset>27</TopAnchorOffset>
 		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<BottomAnchorOffset>9</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -5994,7 +5846,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -6013,7 +5865,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -6032,7 +5884,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -6051,7 +5903,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -6127,7 +5979,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -6165,7 +6017,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -6184,7 +6036,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -6222,7 +6074,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -6832,10 +6684,10 @@
 		<ScreenID>SDL_List</ScreenID>
 		<DrawTemplate>WDT_SDLootList_5</DrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>22</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -6843,111 +6695,90 @@
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
 			<Heading></Heading>
-			<Width>32</Width>
+			<Width>24</Width>
 			<DecalSize>
-				<CX>24</CX>
-				<CY>24</CY>
+				<CX>18</CX>
+				<CY>18</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
 			<Heading>Item</Heading>
-			<Width>168</Width>
+			<Width>160</Width>
 			<Tooltip>Click for stats; hold the right mouse button for a quick look</Tooltip>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
 			<Heading>Loot</Heading>
-			<Width>42</Width>
+			<Width>34</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
 			<Heading>Leave</Heading>
-			<Width>44</Width>
+			<Width>40</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
 			<Heading>Bot</Heading>
-			<Width>38</Width>
+			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
 			<Heading>Always</Heading>
-			<Width>50</Width>
+			<Width>44</Width>
 			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
 			<Heading>Never</Heading>
-			<Width>46</Width>
+			<Width>40</Width>
 			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_5</Header>
+			<Heading>Note</Heading>
+			<Width>104</Width>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
-		</Columns>
-		<Columns>
-			<Header>Header_SDLoot_5</Header>
-			<Heading>Note</Heading>
-			<Width>106</Width>
+			<Tooltip>Make the window wider to see it</Tooltip>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
 	</Listbox>
-	<Label item="SDL_Status_5">
-		<ScreenID>SDL_Status</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>20</BottomAnchorOffset>
-		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Text></Text>
-		<TextColor>
-			<R>255</R>
-			<G>255</G>
-			<B>255</B>
-		</TextColor>
-		<NoWrap>true</NoWrap>
-		<AlignCenter>false</AlignCenter>
-		<AlignRight>false</AlignRight>
-	</Label>
 	<Button item="SDL_All_5">
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>86</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -6967,10 +6798,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>88</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -6990,10 +6821,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>176</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>96</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>170</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>90</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -7013,10 +6844,10 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>50</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>130</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -7032,20 +6863,6 @@
 		</TextColor>
 		<Template>BDT_SDLoot_5</Template>
 	</Button>
-	<StaticAnimation item="SDL_Emblem_5">
-		<ScreenID>SDL_Emblem</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>4</LeftAnchorOffset>
-		<TopAnchorOffset>33</TopAnchorOffset>
-		<RightAnchorOffset>44</RightAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Animation>SDL_Crossed_5</Animation>
-	</StaticAnimation>
 	<Screen item="SDLootWnd_5">
 		<RelativePosition>false</RelativePosition>
 		<Location>
@@ -7053,11 +6870,11 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>702</CX>
-			<CY>256</CY>
+			<CX>530</CX>
+			<CY>180</CY>
 		</Size>
-		<MinHSize>518</MinHSize>
-		<MinVSize>216</MinVSize>
+		<MinHSize>416</MinHSize>
+		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
@@ -7069,8 +6886,6 @@
 		<Style_Border>true</Style_Border>
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>SDL_List_5</Pieces>
-		<Pieces>SDL_Status_5</Pieces>
-		<Pieces>SDL_Emblem_5</Pieces>
 		<Pieces>SDL_All_5</Pieces>
 		<Pieces>SDL_Rules_5</Pieces>
 		<Pieces>SDL_LeaveAll_5</Pieces>
@@ -7137,9 +6952,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
+		<TopAnchorOffset>27</TopAnchorOffset>
 		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<BottomAnchorOffset>9</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -7433,7 +7248,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -7452,7 +7267,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -7471,7 +7286,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -7490,7 +7305,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -7566,7 +7381,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -7604,7 +7419,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -7623,7 +7438,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -7661,7 +7476,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -8271,10 +8086,10 @@
 		<ScreenID>SDL_List</ScreenID>
 		<DrawTemplate>WDT_SDLootList_6</DrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>22</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -8282,111 +8097,90 @@
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
 			<Heading></Heading>
-			<Width>32</Width>
+			<Width>24</Width>
 			<DecalSize>
-				<CX>24</CX>
-				<CY>24</CY>
+				<CX>18</CX>
+				<CY>18</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
 			<Heading>Item</Heading>
-			<Width>168</Width>
+			<Width>160</Width>
 			<Tooltip>Click for stats; hold the right mouse button for a quick look</Tooltip>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
 			<Heading>Loot</Heading>
-			<Width>42</Width>
+			<Width>34</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
 			<Heading>Leave</Heading>
-			<Width>44</Width>
+			<Width>40</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
 			<Heading>Bot</Heading>
-			<Width>38</Width>
+			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
 			<Heading>Always</Heading>
-			<Width>50</Width>
+			<Width>44</Width>
 			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
 			<Heading>Never</Heading>
-			<Width>46</Width>
+			<Width>40</Width>
 			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_6</Header>
+			<Heading>Note</Heading>
+			<Width>104</Width>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
-		</Columns>
-		<Columns>
-			<Header>Header_SDLoot_6</Header>
-			<Heading>Note</Heading>
-			<Width>106</Width>
+			<Tooltip>Make the window wider to see it</Tooltip>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
 	</Listbox>
-	<Label item="SDL_Status_6">
-		<ScreenID>SDL_Status</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>20</BottomAnchorOffset>
-		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Text></Text>
-		<TextColor>
-			<R>255</R>
-			<G>255</G>
-			<B>255</B>
-		</TextColor>
-		<NoWrap>true</NoWrap>
-		<AlignCenter>false</AlignCenter>
-		<AlignRight>false</AlignRight>
-	</Label>
 	<Button item="SDL_All_6">
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>86</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -8406,10 +8200,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>88</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -8429,10 +8223,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>176</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>96</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>170</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>90</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -8452,10 +8246,10 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>50</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>130</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -8471,20 +8265,6 @@
 		</TextColor>
 		<Template>BDT_SDLoot_6</Template>
 	</Button>
-	<StaticAnimation item="SDL_Emblem_6">
-		<ScreenID>SDL_Emblem</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>4</LeftAnchorOffset>
-		<TopAnchorOffset>33</TopAnchorOffset>
-		<RightAnchorOffset>44</RightAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Animation>SDL_Crossed_6</Animation>
-	</StaticAnimation>
 	<Screen item="SDLootWnd_6">
 		<RelativePosition>false</RelativePosition>
 		<Location>
@@ -8492,11 +8272,11 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>702</CX>
-			<CY>256</CY>
+			<CX>530</CX>
+			<CY>180</CY>
 		</Size>
-		<MinHSize>518</MinHSize>
-		<MinVSize>216</MinVSize>
+		<MinHSize>416</MinHSize>
+		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
@@ -8508,8 +8288,6 @@
 		<Style_Border>true</Style_Border>
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>SDL_List_6</Pieces>
-		<Pieces>SDL_Status_6</Pieces>
-		<Pieces>SDL_Emblem_6</Pieces>
 		<Pieces>SDL_All_6</Pieces>
 		<Pieces>SDL_Rules_6</Pieces>
 		<Pieces>SDL_LeaveAll_6</Pieces>
@@ -8576,9 +8354,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
+		<TopAnchorOffset>27</TopAnchorOffset>
 		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<BottomAnchorOffset>9</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -8872,7 +8650,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -8891,7 +8669,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -8910,7 +8688,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -8929,7 +8707,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -9005,7 +8783,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -9043,7 +8821,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -9062,7 +8840,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -9100,7 +8878,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -9710,10 +9488,10 @@
 		<ScreenID>SDL_List</ScreenID>
 		<DrawTemplate>WDT_SDLootList_7</DrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>22</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -9721,111 +9499,90 @@
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
 			<Heading></Heading>
-			<Width>32</Width>
+			<Width>24</Width>
 			<DecalSize>
-				<CX>24</CX>
-				<CY>24</CY>
+				<CX>18</CX>
+				<CY>18</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
 			<Heading>Item</Heading>
-			<Width>168</Width>
+			<Width>160</Width>
 			<Tooltip>Click for stats; hold the right mouse button for a quick look</Tooltip>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
 			<Heading>Loot</Heading>
-			<Width>42</Width>
+			<Width>34</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
 			<Heading>Leave</Heading>
-			<Width>44</Width>
+			<Width>40</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
 			<Heading>Bot</Heading>
-			<Width>38</Width>
+			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
 			<Heading>Always</Heading>
-			<Width>50</Width>
+			<Width>44</Width>
 			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
 			<Heading>Never</Heading>
-			<Width>46</Width>
+			<Width>40</Width>
 			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_7</Header>
+			<Heading>Note</Heading>
+			<Width>104</Width>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
-		</Columns>
-		<Columns>
-			<Header>Header_SDLoot_7</Header>
-			<Heading>Note</Heading>
-			<Width>106</Width>
+			<Tooltip>Make the window wider to see it</Tooltip>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
 	</Listbox>
-	<Label item="SDL_Status_7">
-		<ScreenID>SDL_Status</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>20</BottomAnchorOffset>
-		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Text></Text>
-		<TextColor>
-			<R>255</R>
-			<G>255</G>
-			<B>255</B>
-		</TextColor>
-		<NoWrap>true</NoWrap>
-		<AlignCenter>false</AlignCenter>
-		<AlignRight>false</AlignRight>
-	</Label>
 	<Button item="SDL_All_7">
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>86</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -9845,10 +9602,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>88</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -9868,10 +9625,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>176</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>96</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>170</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>90</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -9891,10 +9648,10 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>50</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>130</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -9910,20 +9667,6 @@
 		</TextColor>
 		<Template>BDT_SDLoot_7</Template>
 	</Button>
-	<StaticAnimation item="SDL_Emblem_7">
-		<ScreenID>SDL_Emblem</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>4</LeftAnchorOffset>
-		<TopAnchorOffset>33</TopAnchorOffset>
-		<RightAnchorOffset>44</RightAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Animation>SDL_Crossed_7</Animation>
-	</StaticAnimation>
 	<Screen item="SDLootWnd_7">
 		<RelativePosition>false</RelativePosition>
 		<Location>
@@ -9931,11 +9674,11 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>702</CX>
-			<CY>256</CY>
+			<CX>530</CX>
+			<CY>180</CY>
 		</Size>
-		<MinHSize>518</MinHSize>
-		<MinVSize>216</MinVSize>
+		<MinHSize>416</MinHSize>
+		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
@@ -9947,8 +9690,6 @@
 		<Style_Border>true</Style_Border>
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>SDL_List_7</Pieces>
-		<Pieces>SDL_Status_7</Pieces>
-		<Pieces>SDL_Emblem_7</Pieces>
 		<Pieces>SDL_All_7</Pieces>
 		<Pieces>SDL_Rules_7</Pieces>
 		<Pieces>SDL_LeaveAll_7</Pieces>
@@ -10015,9 +9756,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
+		<TopAnchorOffset>27</TopAnchorOffset>
 		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<BottomAnchorOffset>9</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -10311,7 +10052,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -10330,7 +10071,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -10349,7 +10090,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -10368,7 +10109,7 @@
 			</Location>
 			<Size>
 				<CX>80</CX>
-				<CY>22</CY>
+				<CY>18</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -10444,7 +10185,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -10482,7 +10223,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -10501,7 +10242,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -10539,7 +10280,7 @@
 			</Location>
 			<Size>
 				<CX>16</CX>
-				<CY>100</CY>
+				<CY>62</CY>
 			</Size>
 			<Hotspot>
 				<X>0</X>
@@ -11149,10 +10890,10 @@
 		<ScreenID>SDL_List</ScreenID>
 		<DrawTemplate>WDT_SDLootList_8</DrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>6</LeftAnchorOffset>
-		<TopAnchorOffset>22</TopAnchorOffset>
-		<RightAnchorOffset>6</RightAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -11160,111 +10901,90 @@
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
 			<Heading></Heading>
-			<Width>32</Width>
+			<Width>24</Width>
 			<DecalSize>
-				<CX>24</CX>
-				<CY>24</CY>
+				<CX>18</CX>
+				<CY>18</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
 			<Heading>Item</Heading>
-			<Width>168</Width>
+			<Width>160</Width>
 			<Tooltip>Click for stats; hold the right mouse button for a quick look</Tooltip>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
 			<Heading>Loot</Heading>
-			<Width>42</Width>
+			<Width>34</Width>
 			<Tooltip>Take it. For a shared item: Need</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
 			<Heading>Leave</Heading>
-			<Width>44</Width>
+			<Width>40</Width>
 			<Tooltip>Leave it on the corpse. For a shared item: Pass</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
 			<Heading>Bot</Heading>
-			<Width>38</Width>
+			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
 			<Heading>Always</Heading>
-			<Width>50</Width>
+			<Width>44</Width>
 			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
 			<Heading>Never</Heading>
-			<Width>46</Width>
+			<Width>40</Width>
 			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
 			<DecalSize>
-				<CX>26</CX>
-				<CY>26</CY>
+				<CX>20</CX>
+				<CY>20</CY>
 			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_8</Header>
+			<Heading>Note</Heading>
+			<Width>104</Width>
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
-		</Columns>
-		<Columns>
-			<Header>Header_SDLoot_8</Header>
-			<Heading>Note</Heading>
-			<Width>106</Width>
+			<Tooltip>Make the window wider to see it</Tooltip>
 		</Columns>
 		<Style_Border>true</Style_Border>
 		<Style_VScroll>true</Style_VScroll>
 	</Listbox>
-	<Label item="SDL_Status_8">
-		<ScreenID>SDL_Status</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>20</BottomAnchorOffset>
-		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Text></Text>
-		<TextColor>
-			<R>255</R>
-			<G>255</G>
-			<B>255</B>
-		</TextColor>
-		<NoWrap>true</NoWrap>
-		<AlignCenter>false</AlignCenter>
-		<AlignRight>false</AlignRight>
-	</Label>
 	<Button item="SDL_All_8">
 		<ScreenID>SDL_All</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>86</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>6</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -11284,10 +11004,10 @@
 		<ScreenID>SDL_Rules</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>8</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>88</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -11307,10 +11027,10 @@
 		<ScreenID>SDL_LeaveAll</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>176</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>96</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>170</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>90</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -11330,10 +11050,10 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>50</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>130</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>86</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -11349,20 +11069,6 @@
 		</TextColor>
 		<Template>BDT_SDLoot_8</Template>
 	</Button>
-	<StaticAnimation item="SDL_Emblem_8">
-		<ScreenID>SDL_Emblem</ScreenID>
-		<RelativePosition>true</RelativePosition>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>4</LeftAnchorOffset>
-		<TopAnchorOffset>33</TopAnchorOffset>
-		<RightAnchorOffset>44</RightAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Animation>SDL_Crossed_8</Animation>
-	</StaticAnimation>
 	<Screen item="SDLootWnd_8">
 		<RelativePosition>false</RelativePosition>
 		<Location>
@@ -11370,11 +11076,11 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>702</CX>
-			<CY>256</CY>
+			<CX>530</CX>
+			<CY>180</CY>
 		</Size>
-		<MinHSize>518</MinHSize>
-		<MinVSize>216</MinVSize>
+		<MinHSize>416</MinHSize>
+		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
@@ -11386,8 +11092,6 @@
 		<Style_Border>true</Style_Border>
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>SDL_List_8</Pieces>
-		<Pieces>SDL_Status_8</Pieces>
-		<Pieces>SDL_Emblem_8</Pieces>
 		<Pieces>SDL_All_8</Pieces>
 		<Pieces>SDL_Rules_8</Pieces>
 		<Pieces>SDL_LeaveAll_8</Pieces>
@@ -11454,9 +11158,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>88</LeftAnchorOffset>
-		<TopAnchorOffset>29</TopAnchorOffset>
+		<TopAnchorOffset>27</TopAnchorOffset>
 		<RightAnchorOffset>8</RightAnchorOffset>
-		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<BottomAnchorOffset>9</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
