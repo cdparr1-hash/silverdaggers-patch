@@ -1257,14 +1257,14 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<LeftAnchorOffset>50</LeftAnchorOffset>
 		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>184</RightAnchorOffset>
+		<RightAnchorOffset>130</RightAnchorOffset>
 		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>false</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
@@ -2696,14 +2696,14 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<LeftAnchorOffset>50</LeftAnchorOffset>
 		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>184</RightAnchorOffset>
+		<RightAnchorOffset>130</RightAnchorOffset>
 		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>false</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
@@ -4135,14 +4135,14 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<LeftAnchorOffset>50</LeftAnchorOffset>
 		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>184</RightAnchorOffset>
+		<RightAnchorOffset>130</RightAnchorOffset>
 		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>false</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
@@ -5574,14 +5574,14 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<LeftAnchorOffset>50</LeftAnchorOffset>
 		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>184</RightAnchorOffset>
+		<RightAnchorOffset>130</RightAnchorOffset>
 		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>false</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
@@ -7013,14 +7013,14 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<LeftAnchorOffset>50</LeftAnchorOffset>
 		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>184</RightAnchorOffset>
+		<RightAnchorOffset>130</RightAnchorOffset>
 		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>false</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
@@ -8452,14 +8452,14 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<LeftAnchorOffset>50</LeftAnchorOffset>
 		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>184</RightAnchorOffset>
+		<RightAnchorOffset>130</RightAnchorOffset>
 		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>false</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
@@ -9891,14 +9891,14 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<LeftAnchorOffset>50</LeftAnchorOffset>
 		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>184</RightAnchorOffset>
+		<RightAnchorOffset>130</RightAnchorOffset>
 		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>false</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
@@ -11330,14 +11330,14 @@
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<LeftAnchorOffset>50</LeftAnchorOffset>
 		<TopAnchorOffset>29</TopAnchorOffset>
-		<RightAnchorOffset>184</RightAnchorOffset>
+		<RightAnchorOffset>130</RightAnchorOffset>
 		<BottomAnchorOffset>7</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<LeftAnchorToLeft>false</LeftAnchorToLeft>
-		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
