@@ -171,6 +171,44 @@
 			<Duration>1000</Duration>
 		</Frames>
 	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicAlways_1">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot11.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicNever_1">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot11.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
 	<Ui2DAnimation item="SDL_PicEmpty_1">
 		<Cycle>true</Cycle>
 		<Frames>
@@ -1093,6 +1131,26 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
+			<Heading>Always</Heading>
+			<Width>50</Width>
+			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_1</Header>
+			<Heading>Never</Heading>
+			<Width>46</Width>
+			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_1</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
 		</Columns>
@@ -1195,6 +1253,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_1</Template>
 	</Button>
+	<Button item="SDL_Filters_1">
+		<ScreenID>SDL_Filters</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>184</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Loot Rules</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_1</Template>
+	</Button>
 	<StaticAnimation item="SDL_Emblem_1">
 		<ScreenID>SDL_Emblem</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -1216,10 +1297,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>606</CX>
+			<CX>702</CX>
 			<CY>256</CY>
 		</Size>
-		<MinHSize>422</MinHSize>
+		<MinHSize>518</MinHSize>
 		<MinVSize>216</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -1237,6 +1318,7 @@
 		<Pieces>SDL_All_1</Pieces>
 		<Pieces>SDL_Rules_1</Pieces>
 		<Pieces>SDL_LeaveAll_1</Pieces>
+		<Pieces>SDL_Filters_1</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_1">
 		<ScreenID>SDA_List</ScreenID>
@@ -1516,6 +1598,44 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicAlways_2">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot21.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicNever_2">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot21.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>176</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -2450,6 +2570,26 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
+			<Heading>Always</Heading>
+			<Width>50</Width>
+			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_2</Header>
+			<Heading>Never</Heading>
+			<Width>46</Width>
+			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_2</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
 		</Columns>
@@ -2552,6 +2692,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_2</Template>
 	</Button>
+	<Button item="SDL_Filters_2">
+		<ScreenID>SDL_Filters</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>184</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Loot Rules</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_2</Template>
+	</Button>
 	<StaticAnimation item="SDL_Emblem_2">
 		<ScreenID>SDL_Emblem</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -2573,10 +2736,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>606</CX>
+			<CX>702</CX>
 			<CY>256</CY>
 		</Size>
-		<MinHSize>422</MinHSize>
+		<MinHSize>518</MinHSize>
 		<MinVSize>216</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -2594,6 +2757,7 @@
 		<Pieces>SDL_All_2</Pieces>
 		<Pieces>SDL_Rules_2</Pieces>
 		<Pieces>SDL_LeaveAll_2</Pieces>
+		<Pieces>SDL_Filters_2</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_2">
 		<ScreenID>SDA_List</ScreenID>
@@ -2873,6 +3037,44 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicAlways_3">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot31.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicNever_3">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot31.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>176</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -3807,6 +4009,26 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
+			<Heading>Always</Heading>
+			<Width>50</Width>
+			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_3</Header>
+			<Heading>Never</Heading>
+			<Width>46</Width>
+			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_3</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
 		</Columns>
@@ -3909,6 +4131,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_3</Template>
 	</Button>
+	<Button item="SDL_Filters_3">
+		<ScreenID>SDL_Filters</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>184</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Loot Rules</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_3</Template>
+	</Button>
 	<StaticAnimation item="SDL_Emblem_3">
 		<ScreenID>SDL_Emblem</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -3930,10 +4175,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>606</CX>
+			<CX>702</CX>
 			<CY>256</CY>
 		</Size>
-		<MinHSize>422</MinHSize>
+		<MinHSize>518</MinHSize>
 		<MinVSize>216</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -3951,6 +4196,7 @@
 		<Pieces>SDL_All_3</Pieces>
 		<Pieces>SDL_Rules_3</Pieces>
 		<Pieces>SDL_LeaveAll_3</Pieces>
+		<Pieces>SDL_Filters_3</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_3">
 		<ScreenID>SDA_List</ScreenID>
@@ -4230,6 +4476,44 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicAlways_4">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot41.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicNever_4">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot41.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>176</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -5164,6 +5448,26 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
+			<Heading>Always</Heading>
+			<Width>50</Width>
+			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_4</Header>
+			<Heading>Never</Heading>
+			<Width>46</Width>
+			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_4</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
 		</Columns>
@@ -5266,6 +5570,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_4</Template>
 	</Button>
+	<Button item="SDL_Filters_4">
+		<ScreenID>SDL_Filters</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>184</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Loot Rules</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_4</Template>
+	</Button>
 	<StaticAnimation item="SDL_Emblem_4">
 		<ScreenID>SDL_Emblem</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -5287,10 +5614,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>606</CX>
+			<CX>702</CX>
 			<CY>256</CY>
 		</Size>
-		<MinHSize>422</MinHSize>
+		<MinHSize>518</MinHSize>
 		<MinVSize>216</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -5308,6 +5635,7 @@
 		<Pieces>SDL_All_4</Pieces>
 		<Pieces>SDL_Rules_4</Pieces>
 		<Pieces>SDL_LeaveAll_4</Pieces>
+		<Pieces>SDL_Filters_4</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_4">
 		<ScreenID>SDA_List</ScreenID>
@@ -5587,6 +5915,44 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicAlways_5">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot51.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicNever_5">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot51.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>176</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -6521,6 +6887,26 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
+			<Heading>Always</Heading>
+			<Width>50</Width>
+			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_5</Header>
+			<Heading>Never</Heading>
+			<Width>46</Width>
+			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_5</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
 		</Columns>
@@ -6623,6 +7009,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_5</Template>
 	</Button>
+	<Button item="SDL_Filters_5">
+		<ScreenID>SDL_Filters</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>184</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Loot Rules</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_5</Template>
+	</Button>
 	<StaticAnimation item="SDL_Emblem_5">
 		<ScreenID>SDL_Emblem</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -6644,10 +7053,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>606</CX>
+			<CX>702</CX>
 			<CY>256</CY>
 		</Size>
-		<MinHSize>422</MinHSize>
+		<MinHSize>518</MinHSize>
 		<MinVSize>216</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -6665,6 +7074,7 @@
 		<Pieces>SDL_All_5</Pieces>
 		<Pieces>SDL_Rules_5</Pieces>
 		<Pieces>SDL_LeaveAll_5</Pieces>
+		<Pieces>SDL_Filters_5</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_5">
 		<ScreenID>SDA_List</ScreenID>
@@ -6944,6 +7354,44 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicAlways_6">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot61.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicNever_6">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot61.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>176</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -7878,6 +8326,26 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
+			<Heading>Always</Heading>
+			<Width>50</Width>
+			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_6</Header>
+			<Heading>Never</Heading>
+			<Width>46</Width>
+			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_6</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
 		</Columns>
@@ -7980,6 +8448,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_6</Template>
 	</Button>
+	<Button item="SDL_Filters_6">
+		<ScreenID>SDL_Filters</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>184</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Loot Rules</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_6</Template>
+	</Button>
 	<StaticAnimation item="SDL_Emblem_6">
 		<ScreenID>SDL_Emblem</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -8001,10 +8492,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>606</CX>
+			<CX>702</CX>
 			<CY>256</CY>
 		</Size>
-		<MinHSize>422</MinHSize>
+		<MinHSize>518</MinHSize>
 		<MinVSize>216</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -8022,6 +8513,7 @@
 		<Pieces>SDL_All_6</Pieces>
 		<Pieces>SDL_Rules_6</Pieces>
 		<Pieces>SDL_LeaveAll_6</Pieces>
+		<Pieces>SDL_Filters_6</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_6">
 		<ScreenID>SDA_List</ScreenID>
@@ -8301,6 +8793,44 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicAlways_7">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot71.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicNever_7">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot71.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>176</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -9235,6 +9765,26 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
+			<Heading>Always</Heading>
+			<Width>50</Width>
+			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_7</Header>
+			<Heading>Never</Heading>
+			<Width>46</Width>
+			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_7</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
 		</Columns>
@@ -9337,6 +9887,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_7</Template>
 	</Button>
+	<Button item="SDL_Filters_7">
+		<ScreenID>SDL_Filters</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>184</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Loot Rules</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_7</Template>
+	</Button>
 	<StaticAnimation item="SDL_Emblem_7">
 		<ScreenID>SDL_Emblem</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -9358,10 +9931,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>606</CX>
+			<CX>702</CX>
 			<CY>256</CY>
 		</Size>
-		<MinHSize>422</MinHSize>
+		<MinHSize>518</MinHSize>
 		<MinVSize>216</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -9379,6 +9952,7 @@
 		<Pieces>SDL_All_7</Pieces>
 		<Pieces>SDL_Rules_7</Pieces>
 		<Pieces>SDL_LeaveAll_7</Pieces>
+		<Pieces>SDL_Filters_7</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_7">
 		<ScreenID>SDA_List</ScreenID>
@@ -9658,6 +10232,44 @@
 			<Location>
 				<X>224</X>
 				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicAlways_8">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot81.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>140</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicNever_8">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot81.tga</Texture>
+			<Location>
+				<X>200</X>
+				<Y>176</Y>
 			</Location>
 			<Size>
 				<CX>32</CX>
@@ -10592,6 +11204,26 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
+			<Heading>Always</Heading>
+			<Width>50</Width>
+			<Tooltip>Always loot this item by itself from now on. Undo it with the Loot Rules button. For a shared item it chooses Greed</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_8</Header>
+			<Heading>Never</Heading>
+			<Width>46</Width>
+			<Tooltip>Never show this item again. Undo it with the Loot Rules button</Tooltip>
+			<DecalSize>
+				<CX>26</CX>
+				<CY>26</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_8</Header>
 			<Heading>NPC Name</Heading>
 			<Width>116</Width>
 		</Columns>
@@ -10694,6 +11326,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_8</Template>
 	</Button>
+	<Button item="SDL_Filters_8">
+		<ScreenID>SDL_Filters</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>264</LeftAnchorOffset>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<RightAnchorOffset>184</RightAnchorOffset>
+		<BottomAnchorOffset>7</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Everything you set to Always or Never; take it off the list here</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Loot Rules</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_8</Template>
+	</Button>
 	<StaticAnimation item="SDL_Emblem_8">
 		<ScreenID>SDL_Emblem</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -10715,10 +11370,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>606</CX>
+			<CX>702</CX>
 			<CY>256</CY>
 		</Size>
-		<MinHSize>422</MinHSize>
+		<MinHSize>518</MinHSize>
 		<MinVSize>216</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -10736,6 +11391,7 @@
 		<Pieces>SDL_All_8</Pieces>
 		<Pieces>SDL_Rules_8</Pieces>
 		<Pieces>SDL_LeaveAll_8</Pieces>
+		<Pieces>SDL_Filters_8</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_8">
 		<ScreenID>SDA_List</ScreenID>
