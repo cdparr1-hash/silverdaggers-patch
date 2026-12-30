@@ -209,6 +209,25 @@
 			<Duration>1000</Duration>
 		</Frames>
 	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicSell_1">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot11.tga</Texture>
+			<Location>
+				<X>166</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
 	<Ui2DAnimation item="SDL_PicEmpty_1">
 		<Cycle>true</Cycle>
 		<Frames>
@@ -1121,6 +1140,16 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_1</Header>
+			<Heading>Sell</Heading>
+			<Width>34</Width>
+			<Tooltip>Sell this one right away, upgrade or not. The chat has a link to buy it back</Tooltip>
+			<DecalSize>
+				<CX>20</CX>
+				<CY>20</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_1</Header>
 			<Heading>Bot</Heading>
 			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
@@ -1245,9 +1274,9 @@
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
-		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<TooltipReference>Sell everything that is still under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
-		<Text>Sell</Text>
+		<Text>Sell All</Text>
 		<TextColor>
 			<R>255</R>
 			<G>255</G>
@@ -1285,10 +1314,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>530</CX>
+			<CX>564</CX>
 			<CY>180</CY>
 		</Size>
-		<MinHSize>416</MinHSize>
+		<MinHSize>450</MinHSize>
 		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -1622,6 +1651,25 @@
 			<Texture>sd_loot21.tga</Texture>
 			<Location>
 				<X>200</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicSell_2">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot21.tga</Texture>
+			<Location>
+				<X>166</X>
 				<Y>176</Y>
 			</Location>
 			<Size>
@@ -2547,6 +2595,16 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_2</Header>
+			<Heading>Sell</Heading>
+			<Width>34</Width>
+			<Tooltip>Sell this one right away, upgrade or not. The chat has a link to buy it back</Tooltip>
+			<DecalSize>
+				<CX>20</CX>
+				<CY>20</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_2</Header>
 			<Heading>Bot</Heading>
 			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
@@ -2671,9 +2729,9 @@
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
-		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<TooltipReference>Sell everything that is still under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
-		<Text>Sell</Text>
+		<Text>Sell All</Text>
 		<TextColor>
 			<R>255</R>
 			<G>255</G>
@@ -2711,10 +2769,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>530</CX>
+			<CX>564</CX>
 			<CY>180</CY>
 		</Size>
-		<MinHSize>416</MinHSize>
+		<MinHSize>450</MinHSize>
 		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -3048,6 +3106,25 @@
 			<Texture>sd_loot31.tga</Texture>
 			<Location>
 				<X>200</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicSell_3">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot31.tga</Texture>
+			<Location>
+				<X>166</X>
 				<Y>176</Y>
 			</Location>
 			<Size>
@@ -3973,6 +4050,16 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_3</Header>
+			<Heading>Sell</Heading>
+			<Width>34</Width>
+			<Tooltip>Sell this one right away, upgrade or not. The chat has a link to buy it back</Tooltip>
+			<DecalSize>
+				<CX>20</CX>
+				<CY>20</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_3</Header>
 			<Heading>Bot</Heading>
 			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
@@ -4097,9 +4184,9 @@
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
-		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<TooltipReference>Sell everything that is still under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
-		<Text>Sell</Text>
+		<Text>Sell All</Text>
 		<TextColor>
 			<R>255</R>
 			<G>255</G>
@@ -4137,10 +4224,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>530</CX>
+			<CX>564</CX>
 			<CY>180</CY>
 		</Size>
-		<MinHSize>416</MinHSize>
+		<MinHSize>450</MinHSize>
 		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -4474,6 +4561,25 @@
 			<Texture>sd_loot41.tga</Texture>
 			<Location>
 				<X>200</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicSell_4">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot41.tga</Texture>
+			<Location>
+				<X>166</X>
 				<Y>176</Y>
 			</Location>
 			<Size>
@@ -5399,6 +5505,16 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_4</Header>
+			<Heading>Sell</Heading>
+			<Width>34</Width>
+			<Tooltip>Sell this one right away, upgrade or not. The chat has a link to buy it back</Tooltip>
+			<DecalSize>
+				<CX>20</CX>
+				<CY>20</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_4</Header>
 			<Heading>Bot</Heading>
 			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
@@ -5523,9 +5639,9 @@
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
-		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<TooltipReference>Sell everything that is still under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
-		<Text>Sell</Text>
+		<Text>Sell All</Text>
 		<TextColor>
 			<R>255</R>
 			<G>255</G>
@@ -5563,10 +5679,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>530</CX>
+			<CX>564</CX>
 			<CY>180</CY>
 		</Size>
-		<MinHSize>416</MinHSize>
+		<MinHSize>450</MinHSize>
 		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -5900,6 +6016,25 @@
 			<Texture>sd_loot51.tga</Texture>
 			<Location>
 				<X>200</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicSell_5">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot51.tga</Texture>
+			<Location>
+				<X>166</X>
 				<Y>176</Y>
 			</Location>
 			<Size>
@@ -6825,6 +6960,16 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_5</Header>
+			<Heading>Sell</Heading>
+			<Width>34</Width>
+			<Tooltip>Sell this one right away, upgrade or not. The chat has a link to buy it back</Tooltip>
+			<DecalSize>
+				<CX>20</CX>
+				<CY>20</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_5</Header>
 			<Heading>Bot</Heading>
 			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
@@ -6949,9 +7094,9 @@
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
-		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<TooltipReference>Sell everything that is still under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
-		<Text>Sell</Text>
+		<Text>Sell All</Text>
 		<TextColor>
 			<R>255</R>
 			<G>255</G>
@@ -6989,10 +7134,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>530</CX>
+			<CX>564</CX>
 			<CY>180</CY>
 		</Size>
-		<MinHSize>416</MinHSize>
+		<MinHSize>450</MinHSize>
 		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -7326,6 +7471,25 @@
 			<Texture>sd_loot61.tga</Texture>
 			<Location>
 				<X>200</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicSell_6">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot61.tga</Texture>
+			<Location>
+				<X>166</X>
 				<Y>176</Y>
 			</Location>
 			<Size>
@@ -8251,6 +8415,16 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_6</Header>
+			<Heading>Sell</Heading>
+			<Width>34</Width>
+			<Tooltip>Sell this one right away, upgrade or not. The chat has a link to buy it back</Tooltip>
+			<DecalSize>
+				<CX>20</CX>
+				<CY>20</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_6</Header>
 			<Heading>Bot</Heading>
 			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
@@ -8375,9 +8549,9 @@
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
-		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<TooltipReference>Sell everything that is still under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
-		<Text>Sell</Text>
+		<Text>Sell All</Text>
 		<TextColor>
 			<R>255</R>
 			<G>255</G>
@@ -8415,10 +8589,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>530</CX>
+			<CX>564</CX>
 			<CY>180</CY>
 		</Size>
-		<MinHSize>416</MinHSize>
+		<MinHSize>450</MinHSize>
 		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -8752,6 +8926,25 @@
 			<Texture>sd_loot71.tga</Texture>
 			<Location>
 				<X>200</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicSell_7">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot71.tga</Texture>
+			<Location>
+				<X>166</X>
 				<Y>176</Y>
 			</Location>
 			<Size>
@@ -9677,6 +9870,16 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_7</Header>
+			<Heading>Sell</Heading>
+			<Width>34</Width>
+			<Tooltip>Sell this one right away, upgrade or not. The chat has a link to buy it back</Tooltip>
+			<DecalSize>
+				<CX>20</CX>
+				<CY>20</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_7</Header>
 			<Heading>Bot</Heading>
 			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
@@ -9801,9 +10004,9 @@
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
-		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<TooltipReference>Sell everything that is still under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
-		<Text>Sell</Text>
+		<Text>Sell All</Text>
 		<TextColor>
 			<R>255</R>
 			<G>255</G>
@@ -9841,10 +10044,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>530</CX>
+			<CX>564</CX>
 			<CY>180</CY>
 		</Size>
-		<MinHSize>416</MinHSize>
+		<MinHSize>450</MinHSize>
 		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -10178,6 +10381,25 @@
 			<Texture>sd_loot81.tga</Texture>
 			<Location>
 				<X>200</X>
+				<Y>176</Y>
+			</Location>
+			<Size>
+				<CX>32</CX>
+				<CY>32</CY>
+			</Size>
+			<Hotspot>
+				<X>0</X>
+				<Y>0</Y>
+			</Hotspot>
+			<Duration>1000</Duration>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="SDL_PicSell_8">
+		<Cycle>true</Cycle>
+		<Frames>
+			<Texture>sd_loot81.tga</Texture>
+			<Location>
+				<X>166</X>
 				<Y>176</Y>
 			</Location>
 			<Size>
@@ -11103,6 +11325,16 @@
 		</Columns>
 		<Columns>
 			<Header>Header_SDLoot_8</Header>
+			<Heading>Sell</Heading>
+			<Width>34</Width>
+			<Tooltip>Sell this one right away, upgrade or not. The chat has a link to buy it back</Tooltip>
+			<DecalSize>
+				<CX>20</CX>
+				<CY>20</CY>
+			</DecalSize>
+		</Columns>
+		<Columns>
+			<Header>Header_SDLoot_8</Header>
 			<Heading>Bot</Heading>
 			<Width>30</Width>
 			<Tooltip>Give it to one of your bots; an arrow with a thick bright edge means it is an upgrade for one. For a shared item: Greed</Tooltip>
@@ -11227,9 +11459,9 @@
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>false</Style_Transparent>
-		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<TooltipReference>Sell everything that is still under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
 		<Style_Checkbox>false</Style_Checkbox>
-		<Text>Sell</Text>
+		<Text>Sell All</Text>
 		<TextColor>
 			<R>255</R>
 			<G>255</G>
@@ -11267,10 +11499,10 @@
 			<Y>120</Y>
 		</Location>
 		<Size>
-			<CX>530</CX>
+			<CX>564</CX>
 			<CY>180</CY>
 		</Size>
-		<MinHSize>416</MinHSize>
+		<MinHSize>450</MinHSize>
 		<MinVSize>148</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
