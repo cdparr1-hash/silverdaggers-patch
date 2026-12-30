@@ -1232,6 +1232,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_1</Template>
 	</Button>
+	<Button item="SDL_Sell_1">
+		<ScreenID>SDL_Sell</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>174</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Sell</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_1</Template>
+	</Button>
 	<Button item="SDL_Filters_1">
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -1281,6 +1304,7 @@
 		<Pieces>SDL_All_1</Pieces>
 		<Pieces>SDL_Rules_1</Pieces>
 		<Pieces>SDL_LeaveAll_1</Pieces>
+		<Pieces>SDL_Sell_1</Pieces>
 		<Pieces>SDL_Filters_1</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_1">
@@ -2634,6 +2658,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_2</Template>
 	</Button>
+	<Button item="SDL_Sell_2">
+		<ScreenID>SDL_Sell</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>174</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Sell</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_2</Template>
+	</Button>
 	<Button item="SDL_Filters_2">
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -2683,6 +2730,7 @@
 		<Pieces>SDL_All_2</Pieces>
 		<Pieces>SDL_Rules_2</Pieces>
 		<Pieces>SDL_LeaveAll_2</Pieces>
+		<Pieces>SDL_Sell_2</Pieces>
 		<Pieces>SDL_Filters_2</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_2">
@@ -4036,6 +4084,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_3</Template>
 	</Button>
+	<Button item="SDL_Sell_3">
+		<ScreenID>SDL_Sell</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>174</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Sell</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_3</Template>
+	</Button>
 	<Button item="SDL_Filters_3">
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -4085,6 +4156,7 @@
 		<Pieces>SDL_All_3</Pieces>
 		<Pieces>SDL_Rules_3</Pieces>
 		<Pieces>SDL_LeaveAll_3</Pieces>
+		<Pieces>SDL_Sell_3</Pieces>
 		<Pieces>SDL_Filters_3</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_3">
@@ -5438,6 +5510,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_4</Template>
 	</Button>
+	<Button item="SDL_Sell_4">
+		<ScreenID>SDL_Sell</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>174</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Sell</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_4</Template>
+	</Button>
 	<Button item="SDL_Filters_4">
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -5487,6 +5582,7 @@
 		<Pieces>SDL_All_4</Pieces>
 		<Pieces>SDL_Rules_4</Pieces>
 		<Pieces>SDL_LeaveAll_4</Pieces>
+		<Pieces>SDL_Sell_4</Pieces>
 		<Pieces>SDL_Filters_4</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_4">
@@ -6840,6 +6936,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_5</Template>
 	</Button>
+	<Button item="SDL_Sell_5">
+		<ScreenID>SDL_Sell</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>174</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Sell</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_5</Template>
+	</Button>
 	<Button item="SDL_Filters_5">
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -6889,6 +7008,7 @@
 		<Pieces>SDL_All_5</Pieces>
 		<Pieces>SDL_Rules_5</Pieces>
 		<Pieces>SDL_LeaveAll_5</Pieces>
+		<Pieces>SDL_Sell_5</Pieces>
 		<Pieces>SDL_Filters_5</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_5">
@@ -8242,6 +8362,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_6</Template>
 	</Button>
+	<Button item="SDL_Sell_6">
+		<ScreenID>SDL_Sell</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>174</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Sell</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_6</Template>
+	</Button>
 	<Button item="SDL_Filters_6">
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -8291,6 +8434,7 @@
 		<Pieces>SDL_All_6</Pieces>
 		<Pieces>SDL_Rules_6</Pieces>
 		<Pieces>SDL_LeaveAll_6</Pieces>
+		<Pieces>SDL_Sell_6</Pieces>
 		<Pieces>SDL_Filters_6</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_6">
@@ -9644,6 +9788,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_7</Template>
 	</Button>
+	<Button item="SDL_Sell_7">
+		<ScreenID>SDL_Sell</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>174</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Sell</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_7</Template>
+	</Button>
 	<Button item="SDL_Filters_7">
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -9693,6 +9860,7 @@
 		<Pieces>SDL_All_7</Pieces>
 		<Pieces>SDL_Rules_7</Pieces>
 		<Pieces>SDL_LeaveAll_7</Pieces>
+		<Pieces>SDL_Sell_7</Pieces>
 		<Pieces>SDL_Filters_7</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_7">
@@ -11046,6 +11214,29 @@
 		</TextColor>
 		<Template>BDT_SDLoot_8</Template>
 	</Button>
+	<Button item="SDL_Sell_8">
+		<ScreenID>SDL_Sell</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<TopAnchorOffset>23</TopAnchorOffset>
+		<RightAnchorOffset>174</RightAnchorOffset>
+		<BottomAnchorOffset>5</BottomAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Sell what is left under Personal Loot, No Drop things too. Upgrades are kept</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Sell</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SDLoot_8</Template>
+	</Button>
 	<Button item="SDL_Filters_8">
 		<ScreenID>SDL_Filters</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -11095,6 +11286,7 @@
 		<Pieces>SDL_All_8</Pieces>
 		<Pieces>SDL_Rules_8</Pieces>
 		<Pieces>SDL_LeaveAll_8</Pieces>
+		<Pieces>SDL_Sell_8</Pieces>
 		<Pieces>SDL_Filters_8</Pieces>
 	</Screen>
 	<Listbox item="SDA_List_8">
